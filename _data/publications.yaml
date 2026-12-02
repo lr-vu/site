@@ -1,4 +1,50 @@
 -   data:
+        accessDate: ''
+        charset: ''
+        collections: []
+        contentType: application/pdf
+        dateAdded: '2026-12-02T08:04:07Z'
+        dateModified: '2026-12-02T08:04:07Z'
+        filename: note.pdf
+        itemType: attachment
+        key: Y6IA5DRQ
+        linkMode: imported_file
+        md5: c345eca9b1b46eccec5859569c7b5358
+        mtime: 1796198647332
+        note: ''
+        relations: {}
+        tags: []
+        title: note
+        url: ''
+        version: 1520
+    key: Y6IA5DRQ
+    library:
+        id: 4989916
+        links:
+            alternate:
+                href: https://www.zotero.org/groups/lrvu-publications
+                type: text/html
+        name: lrvu-publications
+        type: group
+    links:
+        alternate:
+            href: https://www.zotero.org/groups/lrvu-publications/items/Y6IA5DRQ
+            type: text/html
+        self:
+            href: https://api.zotero.org/groups/4989916/items/Y6IA5DRQ
+            type: application/json
+    meta:
+        createdByUser:
+            id: 6261094
+            links:
+                alternate:
+                    href: https://www.zotero.org/hemile
+                    type: text/html
+            name: ''
+            username: hemile
+        numChildren: 22
+    version: 1520
+-   data:
         DOI: ''
         ISBN: ''
         ISSN: ''
