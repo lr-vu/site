@@ -1,4 +1,2783 @@
 -   data:
+        DOI: 10.48550/ARXIV.2605.06951
+        ISSN: ''
+        PMCID: ''
+        PMID: ''
+        abstractNote: ''
+        accessDate: ''
+        archive: ''
+        archiveLocation: ''
+        callNumber: ''
+        citationKey: shahMultiObjectiveConstraintInference2026
+        collections: []
+        creators:
+        -   creatorType: author
+            firstName: Syed Ihtesham Hussain
+            lastName: Shah
+        -   creatorType: author
+            firstName: Floris den
+            lastName: Hengst
+        -   creatorType: author
+            firstName: Aneta
+            lastName: Lisowska
+        -   creatorType: author
+            firstName: Annette ten
+            lastName: Teije
+        date: '2026'
+        dateAdded: '2026-12-07T16:08:50Z'
+        dateModified: '2026-12-07T16:08:50Z'
+        extra: 'arXiv: 2605.06951'
+        issue: ''
+        itemType: journalArticle
+        journalAbbreviation: ''
+        key: 4GL9S355
+        language: ''
+        libraryCatalog: ''
+        pages: ''
+        partNumber: ''
+        partTitle: ''
+        place: ''
+        publicationTitle: CoRR
+        publisher: ''
+        relations: {}
+        rights: ''
+        section: ''
+        series: ''
+        seriesText: ''
+        seriesTitle: ''
+        shortTitle: ''
+        tags: []
+        title: Multi-Objective Constraint Inference using Inverse reinforcement learning
+        url: https://doi.org/10.48550/arXiv.2605.06951
+        version: 1627
+        volume: abs/2605.06951
+    key: 4GL9S355
+    library:
+        id: 4989916
+        links:
+            alternate:
+                href: https://www.zotero.org/groups/lrvu-publications
+                type: text/html
+        name: lrvu-publications
+        type: group
+    links:
+        alternate:
+            href: https://www.zotero.org/groups/lrvu-publications/items/4GL9S355
+            type: text/html
+        self:
+            href: https://api.zotero.org/groups/4989916/items/4GL9S355
+            type: application/json
+    meta:
+        createdByUser:
+            id: 11405446
+            links:
+                alternate:
+                    href: https://www.zotero.org/annettetenteije
+                    type: text/html
+            name: ''
+            username: annettetenteije
+        creatorSummary: Shah et al.
+        lastModifiedByUser:
+            id: 6261094
+            links:
+                alternate:
+                    href: https://www.zotero.org/hemile
+                    type: text/html
+            name: ''
+            username: hemile
+        numChildren: 0
+        parsedDate: '2026'
+    version: 1627
+-   data:
+        DOI: 10.3233/SSW63
+        ISBN: 978-1-64368-686-8
+        ISSN: ''
+        abstractNote: ''
+        accessDate: ''
+        archive: ''
+        archiveLocation: ''
+        callNumber: ''
+        citationKey: shimizuBridgingGapCurated2026
+        collections: []
+        creators:
+        -   creatorType: editor
+            firstName: Cogan
+            lastName: Shimizu
+        -   creatorType: editor
+            firstName: Annette ten
+            lastName: Teije
+        -   creatorType: editor
+            firstName: Heiko
+            lastName: Paulheim
+        -   creatorType: editor
+            firstName: Marta
+            lastName: Sabou
+        -   creatorType: editor
+            firstName: Tassilo
+            lastName: Pellegrini
+        -   creatorType: editor
+            firstName: Giray
+            lastName: Havur
+        -   creatorType: editor
+            firstName: Blerina
+            lastName: Spahiu
+        -   creatorType: editor
+            firstName: Sahar
+            lastName: Vahdati
+        -   creatorType: editor
+            firstName: Angelo A.
+            lastName: Salatino
+        date: '2026'
+        dateAdded: '2026-12-07T16:08:08Z'
+        dateModified: '2026-12-07T16:08:08Z'
+        edition: ''
+        extra: ''
+        format: ''
+        itemType: book
+        key: HADN49VN
+        language: ''
+        libraryCatalog: ''
+        numPages: ''
+        numberOfVolumes: ''
+        originalDate: ''
+        originalPlace: ''
+        originalPublisher: ''
+        place: ''
+        publisher: IOS Press
+        relations: {}
+        rights: ''
+        series: Studies on the Semantic Web
+        seriesNumber: ''
+        shortTitle: ''
+        tags: []
+        title: Bridging the Gap Between Curated and Induced Semantics - Proceedings
+            of the 22nd International Conference on Semantic Systems, SEMANTiCS 2026,
+            15-17 September 2026, Ghent, Belgium
+        url: https://doi.org/10.3233/SSW63
+        version: 1628
+        volume: '63'
+    key: HADN49VN
+    library:
+        id: 4989916
+        links:
+            alternate:
+                href: https://www.zotero.org/groups/lrvu-publications
+                type: text/html
+        name: lrvu-publications
+        type: group
+    links:
+        alternate:
+            href: https://www.zotero.org/groups/lrvu-publications/items/HADN49VN
+            type: text/html
+        self:
+            href: https://api.zotero.org/groups/4989916/items/HADN49VN
+            type: application/json
+    meta:
+        createdByUser:
+            id: 11405446
+            links:
+                alternate:
+                    href: https://www.zotero.org/annettetenteije
+                    type: text/html
+            name: ''
+            username: annettetenteije
+        creatorSummary: Shimizu et al.
+        lastModifiedByUser:
+            id: 6261094
+            links:
+                alternate:
+                    href: https://www.zotero.org/hemile
+                    type: text/html
+            name: ''
+            username: hemile
+        numChildren: 0
+        parsedDate: '2026'
+    version: 1628
+-   data:
+        DOI: 10.1007/978-3-032-25159-6_11
+        ISBN: ''
+        ISSN: ''
+        abstractNote: ''
+        accessDate: ''
+        archive: ''
+        archiveLocation: ''
+        callNumber: ''
+        citationKey: bendlerTool4BoxologySemanticToolbox2026
+        collections: []
+        conferenceName: ''
+        creators:
+        -   creatorType: author
+            firstName: Johannes E.
+            lastName: Bendler
+        -   creatorType: author
+            firstName: Yashrajsinh
+            lastName: Chudasama
+        -   creatorType: author
+            firstName: Mahsa
+            lastName: Forghani
+        -   creatorType: author
+            firstName: Enrique
+            lastName: Iglesias
+        -   creatorType: author
+            firstName: Disha
+            lastName: Purohit
+        -   creatorType: author
+            firstName: Jacquiline
+            lastName: Roney
+        -   creatorType: author
+            firstName: Annette ten
+            lastName: Teije
+        -   creatorType: author
+            firstName: Frank van
+            lastName: Harmelen
+        -   creatorType: author
+            firstName: Maria-Esther
+            lastName: Vidal
+        -   creatorType: editor
+            firstName: Maribel
+            lastName: Acosta
+        -   creatorType: editor
+            firstName: Marieke van
+            lastName: Erp
+        -   creatorType: editor
+            firstName: Sebastian
+            lastName: Rudolph
+        -   creatorType: editor
+            firstName: Olaf
+            lastName: Hartig
+        -   creatorType: editor
+            firstName: Blerina
+            lastName: Spahiu
+        -   creatorType: editor
+            firstName: Anisa
+            lastName: Rula
+        -   creatorType: editor
+            firstName: Daniel
+            lastName: Garijo
+        -   creatorType: editor
+            firstName: Francesco
+            lastName: Osborne
+        date: '2026'
+        dateAdded: '2026-12-07T16:07:04Z'
+        dateModified: '2026-12-07T16:07:04Z'
+        eventPlace: ''
+        extra: ''
+        issue: ''
+        itemType: conferencePaper
+        key: PYWI4CCQ
+        language: ''
+        libraryCatalog: ''
+        numberOfVolumes: ''
+        pages: 191–211
+        place: ''
+        proceedingsTitle: The Semantic Web - 23rd European Semantic Web Conference,
+            ESWC 2026, Dubrovnik, Croatia, May 10-14, 2026, Proceedings, Part II
+        publisher: Springer
+        relations: {}
+        rights: ''
+        series: Lecture Notes in Computer Science
+        seriesNumber: ''
+        shortTitle: ''
+        tags: []
+        title: 'Tool4Boxology: A Semantic Toolbox for Constructing and Analysing Neuro-Symbolic
+            Architectures'
+        url: https://doi.org/10.1007/978-3-032-25159-6\_11
+        version: 1629
+        volume: '16550'
+    key: PYWI4CCQ
+    library:
+        id: 4989916
+        links:
+            alternate:
+                href: https://www.zotero.org/groups/lrvu-publications
+                type: text/html
+        name: lrvu-publications
+        type: group
+    links:
+        alternate:
+            href: https://www.zotero.org/groups/lrvu-publications/items/PYWI4CCQ
+            type: text/html
+        self:
+            href: https://api.zotero.org/groups/4989916/items/PYWI4CCQ
+            type: application/json
+    meta:
+        createdByUser:
+            id: 11405446
+            links:
+                alternate:
+                    href: https://www.zotero.org/annettetenteije
+                    type: text/html
+            name: ''
+            username: annettetenteije
+        creatorSummary: Bendler et al.
+        lastModifiedByUser:
+            id: 6261094
+            links:
+                alternate:
+                    href: https://www.zotero.org/hemile
+                    type: text/html
+            name: ''
+            username: hemile
+        numChildren: 0
+        parsedDate: '2026'
+    version: 1629
+-   data:
+        DOI: 10.5220/0014253100004070
+        ISBN: ''
+        ISSN: ''
+        abstractNote: ''
+        accessDate: ''
+        archive: ''
+        archiveLocation: ''
+        callNumber: ''
+        citationKey: hanHybridDrugDrugInteraction2026a
+        collections: []
+        conferenceName: ''
+        creators:
+        -   creatorType: author
+            firstName: Duru Naz
+            lastName: Han
+        -   creatorType: author
+            firstName: Romy
+            lastName: Vos
+        -   creatorType: author
+            firstName: Annette ten
+            lastName: Teije
+        -   creatorType: editor
+            firstName: Janina
+            lastName: Bahnemann
+        -   creatorType: editor
+            firstName: Sebastian J. F.
+            lastName: Fudickar
+        -   creatorType: editor
+            firstName: Francesco
+            lastName: Mercaldo
+        -   creatorType: editor
+            firstName: Jordi
+            lastName: Solé-Casals
+        -   creatorType: editor
+            firstName: Hui
+            lastName: Liu
+        -   creatorType: editor
+            firstName: Eleni
+            lastName: Kaldoudi
+        -   creatorType: editor
+            firstName: Hugo
+            lastName: Gamboa
+        date: '2026'
+        dateAdded: '2026-12-07T16:05:32Z'
+        dateModified: '2026-12-07T16:05:32Z'
+        eventPlace: ''
+        extra: ''
+        issue: ''
+        itemType: conferencePaper
+        key: L9SWXHZV
+        language: ''
+        libraryCatalog: ''
+        numberOfVolumes: ''
+        pages: 116–127
+        place: ''
+        proceedingsTitle: 'Proceedings of the 19th International Joint Conference
+            on Biomedical Engineering Systems and Technologies, BIOSTEC 2026, Marbella,
+            Spain, March 2-4, 2026, Volume 3: HEALTHINF'
+        publisher: SCITEPRESS
+        relations: {}
+        rights: ''
+        series: ''
+        seriesNumber: ''
+        shortTitle: ''
+        tags: []
+        title: 'Hybrid Drug-Drug Interaction Prediction: Combining Knowledge Graph
+            Embeddings and Symbolic Learning'
+        url: https://doi.org/10.5220/0014253100004070
+        version: 1623
+        volume: ''
+    key: L9SWXHZV
+    library:
+        id: 4989916
+        links:
+            alternate:
+                href: https://www.zotero.org/groups/lrvu-publications
+                type: text/html
+        name: lrvu-publications
+        type: group
+    links:
+        alternate:
+            href: https://www.zotero.org/groups/lrvu-publications/items/L9SWXHZV
+            type: text/html
+        self:
+            href: https://api.zotero.org/groups/4989916/items/L9SWXHZV
+            type: application/json
+    meta:
+        createdByUser:
+            id: 11405446
+            links:
+                alternate:
+                    href: https://www.zotero.org/annettetenteije
+                    type: text/html
+            name: ''
+            username: annettetenteije
+        creatorSummary: Han et al.
+        lastModifiedByUser:
+            id: 6261094
+            links:
+                alternate:
+                    href: https://www.zotero.org/hemile
+                    type: text/html
+            name: ''
+            username: hemile
+        numChildren: 0
+        parsedDate: '2026'
+    version: 1623
+-   data:
+        DOI: 10.5220/0014449500004070
+        ISBN: ''
+        ISSN: ''
+        abstractNote: ''
+        accessDate: ''
+        archive: ''
+        archiveLocation: ''
+        callNumber: ''
+        citationKey: bahramiEffectsSymbolicMethods2026
+        collections: []
+        conferenceName: ''
+        creators:
+        -   creatorType: author
+            firstName: Benedek
+            lastName: Bahrami
+        -   creatorType: author
+            firstName: Annette ten
+            lastName: Teije
+        -   creatorType: editor
+            firstName: Janina
+            lastName: Bahnemann
+        -   creatorType: editor
+            firstName: Sebastian J. F.
+            lastName: Fudickar
+        -   creatorType: editor
+            firstName: Francesco
+            lastName: Mercaldo
+        -   creatorType: editor
+            firstName: Jordi
+            lastName: Solé-Casals
+        -   creatorType: editor
+            firstName: Hui
+            lastName: Liu
+        -   creatorType: editor
+            firstName: Eleni
+            lastName: Kaldoudi
+        -   creatorType: editor
+            firstName: Hugo
+            lastName: Gamboa
+        date: '2026'
+        dateAdded: '2026-12-07T16:04:51Z'
+        dateModified: '2026-12-07T16:04:51Z'
+        eventPlace: ''
+        extra: ''
+        issue: ''
+        itemType: conferencePaper
+        key: GYJ5KW7V
+        language: ''
+        libraryCatalog: ''
+        numberOfVolumes: ''
+        pages: 638–648
+        place: ''
+        proceedingsTitle: 'Proceedings of the 19th International Joint Conference
+            on Biomedical Engineering Systems and Technologies, BIOSTEC 2026, Marbella,
+            Spain, March 2-4, 2026, Volume 4: HEALTHINF'
+        publisher: SCITEPRESS
+        relations: {}
+        rights: ''
+        series: ''
+        seriesNumber: ''
+        shortTitle: ''
+        tags: []
+        title: Effects of Symbolic Methods on Biomedical Graphs for Link Prediction
+        url: https://doi.org/10.5220/0014449500004070
+        version: 1621
+        volume: ''
+    key: GYJ5KW7V
+    library:
+        id: 4989916
+        links:
+            alternate:
+                href: https://www.zotero.org/groups/lrvu-publications
+                type: text/html
+        name: lrvu-publications
+        type: group
+    links:
+        alternate:
+            href: https://www.zotero.org/groups/lrvu-publications/items/GYJ5KW7V
+            type: text/html
+        self:
+            href: https://api.zotero.org/groups/4989916/items/GYJ5KW7V
+            type: application/json
+    meta:
+        createdByUser:
+            id: 11405446
+            links:
+                alternate:
+                    href: https://www.zotero.org/annettetenteije
+                    type: text/html
+            name: ''
+            username: annettetenteije
+        creatorSummary: Bahrami and Teije
+        lastModifiedByUser:
+            id: 6261094
+            links:
+                alternate:
+                    href: https://www.zotero.org/hemile
+                    type: text/html
+            name: ''
+            username: hemile
+        numChildren: 0
+        parsedDate: '2026'
+    version: 1621
+-   data:
+        DOI: 10.1007/978-3-032-30710-1_4
+        ISBN: ''
+        ISSN: ''
+        abstractNote: ''
+        accessDate: ''
+        archive: ''
+        archiveLocation: ''
+        callNumber: ''
+        citationKey: lisowskaAddressingIncompleteData2026
+        collections: []
+        conferenceName: ''
+        creators:
+        -   creatorType: author
+            firstName: Aneta
+            lastName: Lisowska
+        -   creatorType: author
+            firstName: Floris den
+            lastName: Hengst
+        -   creatorType: author
+            firstName: Syed Ihtesham Hussain
+            lastName: Shah
+        -   creatorType: author
+            firstName: Annette ten
+            lastName: Teije
+        -   creatorType: author
+            firstName: Omar
+            lastName: Bohoudi
+        -   creatorType: author
+            firstName: Pauline
+            lastName: Vissers
+        -   creatorType: author
+            firstName: Mahsoem
+            lastName: Ali
+        -   creatorType: author
+            firstName: Laura
+            lastName: Leeuwenburgh
+        -   creatorType: author
+            firstName: Martijn
+            lastName: Stommel
+        -   creatorType: author
+            firstName: Amber
+            lastName: Lamoré
+        -   creatorType: author
+            firstName: Inez M.
+            lastName: Verpalen
+        -   creatorType: author
+            firstName: Marjolein
+            lastName: Homs
+        -   creatorType: author
+            firstName: Bas Groot
+            lastName: Koerkamp
+        -   creatorType: author
+            firstName: Judith De
+            lastName: Vos-Geelen
+        -   creatorType: author
+            firstName: Sven
+            lastName: Mieog
+        -   creatorType: author
+            firstName: Jeanin E. Van
+            lastName: Hooft
+        -   creatorType: author
+            firstName: Lois
+            lastName: Daamen
+        -   creatorType: author
+            firstName: Vincent E. De
+            lastName: Meijer
+        -   creatorType: author
+            firstName: Hanneke
+            lastName: Wilmink
+        -   creatorType: author
+            firstName: Hanneke van
+            lastName: Laarhoven
+        -   creatorType: author
+            firstName: Marc G.
+            lastName: Besselink
+        -   creatorType: author
+            firstName: Geert
+            lastName: Kazemier
+        -   creatorType: editor
+            firstName: Pavel
+            lastName: Andreev
+        -   creatorType: editor
+            firstName: William Van
+            lastName: Woensel
+        -   creatorType: editor
+            firstName: John H.
+            lastName: Holmes
+        -   creatorType: editor
+            firstName: Antoine
+            lastName: Sauré
+        date: '2026'
+        dateAdded: '2026-12-07T16:03:46Z'
+        dateModified: '2026-12-07T16:03:46Z'
+        eventPlace: ''
+        extra: ''
+        issue: ''
+        itemType: conferencePaper
+        key: YEZ46A4D
+        language: ''
+        libraryCatalog: ''
+        numberOfVolumes: ''
+        pages: 28–37
+        place: ''
+        proceedingsTitle: Artificial Intelligence in Medicine - 24th International
+            Conference, AIME 2026, Ottawa, ON, Canada, July 7-10, 2026, Proceedings,
+            Part I
+        publisher: Springer
+        relations: {}
+        rights: ''
+        series: Lecture Notes in Computer Science
+        seriesNumber: ''
+        shortTitle: ''
+        tags: []
+        title: 'Addressing Incomplete Data in Survival and Quality of Life Prediction:
+            A Pancreatic Cancer Case Study'
+        url: https://doi.org/10.1007/978-3-032-30710-1\_4
+        version: 1618
+        volume: '16748'
+    key: YEZ46A4D
+    library:
+        id: 4989916
+        links:
+            alternate:
+                href: https://www.zotero.org/groups/lrvu-publications
+                type: text/html
+        name: lrvu-publications
+        type: group
+    links:
+        alternate:
+            href: https://www.zotero.org/groups/lrvu-publications/items/YEZ46A4D
+            type: text/html
+        self:
+            href: https://api.zotero.org/groups/4989916/items/YEZ46A4D
+            type: application/json
+    meta:
+        createdByUser:
+            id: 11405446
+            links:
+                alternate:
+                    href: https://www.zotero.org/annettetenteije
+                    type: text/html
+            name: ''
+            username: annettetenteije
+        creatorSummary: Lisowska et al.
+        lastModifiedByUser:
+            id: 6261094
+            links:
+                alternate:
+                    href: https://www.zotero.org/hemile
+                    type: text/html
+            name: ''
+            username: hemile
+        numChildren: 0
+        parsedDate: '2026'
+    version: 1618
+-   data:
+        DOI: 10.48550/ARXIV.2610.32443
+        ISSN: ''
+        PMCID: ''
+        PMID: ''
+        abstractNote: ''
+        accessDate: ''
+        archive: ''
+        archiveLocation: ''
+        callNumber: ''
+        citationKey: liDecouplingPatientPersonas2026
+        collections: []
+        creators:
+        -   creatorType: author
+            firstName: Qiyuan
+            lastName: Li
+        -   creatorType: author
+            firstName: Xiaomei
+            lastName: Guo
+        -   creatorType: author
+            firstName: Chao
+            lastName: Gao
+        -   creatorType: author
+            firstName: Haijiang
+            lastName: Liu
+        -   creatorType: author
+            firstName: Deyu
+            lastName: Chen
+        -   creatorType: author
+            firstName: Caicai
+            lastName: Guo
+        -   creatorType: author
+            firstName: Jinguang
+            lastName: Gu
+        date: '2026'
+        dateAdded: '2026-12-07T16:03:29Z'
+        dateModified: '2026-12-07T16:03:29Z'
+        extra: 'arXiv: 2610.32443'
+        issue: ''
+        itemType: journalArticle
+        journalAbbreviation: ''
+        key: JAY78D86
+        language: ''
+        libraryCatalog: ''
+        pages: ''
+        partNumber: ''
+        partTitle: ''
+        place: ''
+        publicationTitle: CoRR
+        publisher: ''
+        relations: {}
+        rights: ''
+        section: ''
+        series: ''
+        seriesText: ''
+        seriesTitle: ''
+        shortTitle: ''
+        tags: []
+        title: 'Decoupling Patient Personas and Clinical Workflows: A Dual-Agent Approach
+            to Realistic Medical Dialogue Generation'
+        url: https://doi.org/10.48550/arXiv.2610.32443
+        version: 1616
+        volume: abs/2610.32443
+    key: JAY78D86
+    library:
+        id: 4989916
+        links:
+            alternate:
+                href: https://www.zotero.org/groups/lrvu-publications
+                type: text/html
+        name: lrvu-publications
+        type: group
+    links:
+        alternate:
+            href: https://www.zotero.org/groups/lrvu-publications/items/JAY78D86
+            type: text/html
+        self:
+            href: https://api.zotero.org/groups/4989916/items/JAY78D86
+            type: application/json
+    meta:
+        createdByUser:
+            id: 13137509
+            links:
+                alternate:
+                    href: https://www.zotero.org/chaohui.guo.cn
+                    type: text/html
+            name: Chaohui Guo
+            username: chaohui.guo.cn
+        creatorSummary: Li et al.
+        lastModifiedByUser:
+            id: 6261094
+            links:
+                alternate:
+                    href: https://www.zotero.org/hemile
+                    type: text/html
+            name: ''
+            username: hemile
+        numChildren: 0
+        parsedDate: '2026'
+    version: 1616
+-   data:
+        DOI: 10.48550/ARXIV.2610.33097
+        abstractNote: 'As polarization grows on social media, understanding how political
+            memes shape online narratives has become increasingly important. Previous
+            research has relied on either qualitative frameworks that are hard to
+            scale or computational methods that lack theoretical grounding. Both approaches
+            treat narrative categories in isolation and focus exclusively on moral
+            portrayals of identity. To address these limitations, we introduce a framework
+            grounded in social science theories, encompassing three categories: social
+            identities (such as gender, politics, and ethnicity), viewpoints (ingroup
+            and outgroup perspectives), and narrative roles (moral character, intelligence,
+            appearance, and power). Building on this framework, we present IRON-Meme,
+            a human-annotated benchmark comprising 1,110 political memes across substantially
+            more templates than existing benchmarks. Our analysis of IRON-Meme shows
+            that most memes assign derogatory roles and that identities, roles, and
+            templates are systematically interconnected. Evaluation of nine vision-language
+            models indicates that frontier-scale and reasoning models achieve the
+            highest performance, while accuracy on social identities and narrative
+            roles decreases for less frequent labels. Incorporating template background
+            knowledge does not enhance narrative role classification, suggesting that
+            meme interpretation relies on how memes are adapted for specific communicative
+            purposes. We make IRON-Meme and our code publicly available.'
+        accessDate: '2026-12-07T16:03:26Z'
+        archive: ''
+        archiveID: ''
+        archiveLocation: ''
+        callNumber: ''
+        citationKey: bolliciIRONMemeBenchmarkStructured2026
+        collections: []
+        creators:
+        -   creatorType: author
+            firstName: Gabriella
+            lastName: Bollici
+        -   creatorType: author
+            firstName: Stefano
+            lastName: De Giorgis
+        -   creatorType: author
+            firstName: Wouter
+            lastName: Van Atteveldt
+        -   creatorType: author
+            firstName: Filip
+            lastName: Ilievski
+        date: '2026-11-13T04:51:23Z'
+        dateAdded: '2026-12-07T16:03:27Z'
+        dateModified: '2026-12-07T16:03:27Z'
+        extra: ''
+        genre: ''
+        itemType: preprint
+        key: ZB8TX53M
+        language: ''
+        libraryCatalog: DOI.org (Datacite)
+        place: ''
+        relations: {}
+        repository: arXiv
+        rights: Creative Commons Attribution 4.0 International
+        series: ''
+        seriesNumber: ''
+        shortTitle: IRON-Meme
+        tags:
+        -   tag: 68T07
+            type: 1
+        -   tag: Artificial Intelligence (cs.AI)
+            type: 1
+        -   tag: 'FOS: Computer and information sciences'
+            type: 1
+        title: 'IRON-Meme: A Benchmark for Structured Understanding of Identities
+            and Roles in Online Meme Narratives'
+        url: https://arxiv.org/abs/2610.33097
+        version: 1615
+    key: ZB8TX53M
+    library:
+        id: 4989916
+        links:
+            alternate:
+                href: https://www.zotero.org/groups/lrvu-publications
+                type: text/html
+        name: lrvu-publications
+        type: group
+    links:
+        alternate:
+            href: https://www.zotero.org/groups/lrvu-publications/items/ZB8TX53M
+            type: text/html
+        self:
+            href: https://api.zotero.org/groups/4989916/items/ZB8TX53M
+            type: application/json
+    meta:
+        createdByUser:
+            id: 13137784
+            links:
+                alternate:
+                    href: https://www.zotero.org/romyvos
+                    type: text/html
+            name: ''
+            username: romyvos
+        creatorSummary: Bollici et al.
+        lastModifiedByUser:
+            id: 6261094
+            links:
+                alternate:
+                    href: https://www.zotero.org/hemile
+                    type: text/html
+            name: ''
+            username: hemile
+        numChildren: 0
+        parsedDate: '2026-11-13'
+    version: 1615
+-   data:
+        DOI: 10.48550/ARXIV.2609.01081
+        ISSN: ''
+        PMCID: ''
+        PMID: ''
+        abstractNote: ''
+        accessDate: ''
+        archive: ''
+        archiveLocation: ''
+        callNumber: ''
+        citationKey: gaoStateSwapProbingSupportElimination2026
+        collections: []
+        creators:
+        -   creatorType: author
+            firstName: Chao
+            lastName: Gao
+        -   creatorType: author
+            firstName: Haijiang
+            lastName: Liu
+        -   creatorType: author
+            firstName: Qiyuan
+            lastName: Li
+        -   creatorType: author
+            firstName: Caicai
+            lastName: Guo
+        -   creatorType: author
+            firstName: Frank van
+            lastName: Harmelen
+        -   creatorType: author
+            firstName: Jinguang
+            lastName: Gu
+        date: '2026'
+        dateAdded: '2026-12-07T16:02:53Z'
+        dateModified: '2026-12-07T16:02:53Z'
+        extra: 'arXiv: 2609.01081'
+        issue: ''
+        itemType: journalArticle
+        journalAbbreviation: ''
+        key: LV8TNY9U
+        language: ''
+        libraryCatalog: ''
+        pages: ''
+        partNumber: ''
+        partTitle: ''
+        place: ''
+        publicationTitle: CoRR
+        publisher: ''
+        relations: {}
+        rights: ''
+        section: ''
+        series: ''
+        seriesText: ''
+        seriesTitle: ''
+        shortTitle: ''
+        tags: []
+        title: 'StateSwap: Probing Support-Elimination Hidden States in Multiple-Choice
+            Questions'
+        url: https://doi.org/10.48550/arXiv.2609.01081
+        version: 1612
+        volume: abs/2609.01081
+    key: LV8TNY9U
+    library:
+        id: 4989916
+        links:
+            alternate:
+                href: https://www.zotero.org/groups/lrvu-publications
+                type: text/html
+        name: lrvu-publications
+        type: group
+    links:
+        alternate:
+            href: https://www.zotero.org/groups/lrvu-publications/items/LV8TNY9U
+            type: text/html
+        self:
+            href: https://api.zotero.org/groups/4989916/items/LV8TNY9U
+            type: application/json
+    meta:
+        createdByUser:
+            id: 13137509
+            links:
+                alternate:
+                    href: https://www.zotero.org/chaohui.guo.cn
+                    type: text/html
+            name: Chaohui Guo
+            username: chaohui.guo.cn
+        creatorSummary: Gao et al.
+        lastModifiedByUser:
+            id: 6261094
+            links:
+                alternate:
+                    href: https://www.zotero.org/hemile
+                    type: text/html
+            name: ''
+            username: hemile
+        numChildren: 0
+        parsedDate: '2026'
+    version: 1612
+-   data:
+        DOI: 10.1007/978-3-032-37574-2_23
+        ISBN: ''
+        ISSN: ''
+        abstractNote: ''
+        accessDate: ''
+        archive: ''
+        archiveLocation: ''
+        callNumber: ''
+        citationKey: chenUnpairedGeometryGuidedSim2Real2026
+        collections: []
+        conferenceName: ''
+        creators:
+        -   creatorType: author
+            firstName: Xinzhuo
+            lastName: Chen
+        -   creatorType: author
+            firstName: Shijie
+            lastName: Wang
+        -   creatorType: author
+            firstName: Chao
+            lastName: Gao
+        -   creatorType: author
+            firstName: Jinguang
+            lastName: Gu
+        -   creatorType: author
+            firstName: Gongjin
+            lastName: Lan
+        -   creatorType: editor
+            firstName: Paolo
+            lastName: Favaro
+        -   creatorType: editor
+            firstName: Zuzana
+            lastName: Kukelova
+        -   creatorType: editor
+            firstName: Atsuto
+            lastName: Maki
+        -   creatorType: editor
+            firstName: Anna
+            lastName: Rohrbach
+        -   creatorType: editor
+            firstName: Konrad
+            lastName: Schindler
+        -   creatorType: editor
+            firstName: Federico
+            lastName: Tombari
+        date: '2026'
+        dateAdded: '2026-12-07T16:02:22Z'
+        dateModified: '2026-12-07T16:02:22Z'
+        eventPlace: ''
+        extra: ''
+        issue: ''
+        itemType: conferencePaper
+        key: 6QRP3WDF
+        language: ''
+        libraryCatalog: ''
+        numberOfVolumes: ''
+        pages: 404–422
+        place: ''
+        proceedingsTitle: Computer Vision - ECCV 2026 - 19th European Conference,
+            Malmö, Sweden, September 8-12, 2026, Proceedings, Part XXI
+        publisher: Springer
+        relations: {}
+        rights: ''
+        series: Lecture Notes in Computer Science
+        seriesNumber: ''
+        shortTitle: ''
+        tags: []
+        title: Unpaired Geometry-Guided Sim2Real Translation for Autonomous Driving
+        url: https://doi.org/10.1007/978-3-032-37574-2\_23
+        version: 1611
+        volume: '17021'
+    key: 6QRP3WDF
+    library:
+        id: 4989916
+        links:
+            alternate:
+                href: https://www.zotero.org/groups/lrvu-publications
+                type: text/html
+        name: lrvu-publications
+        type: group
+    links:
+        alternate:
+            href: https://www.zotero.org/groups/lrvu-publications/items/6QRP3WDF
+            type: text/html
+        self:
+            href: https://api.zotero.org/groups/4989916/items/6QRP3WDF
+            type: application/json
+    meta:
+        createdByUser:
+            id: 13137509
+            links:
+                alternate:
+                    href: https://www.zotero.org/chaohui.guo.cn
+                    type: text/html
+            name: Chaohui Guo
+            username: chaohui.guo.cn
+        creatorSummary: Chen et al.
+        lastModifiedByUser:
+            id: 6261094
+            links:
+                alternate:
+                    href: https://www.zotero.org/hemile
+                    type: text/html
+            name: ''
+            username: hemile
+        numChildren: 0
+        parsedDate: '2026'
+    version: 1611
+-   data:
+        DOI: 10.1609/AAAI.V40I29.39623
+        ISBN: ''
+        ISSN: ''
+        abstractNote: ''
+        accessDate: ''
+        archive: ''
+        archiveLocation: ''
+        callNumber: ''
+        citationKey: mohammadiExactShapleyAttributions2026
+        collections: []
+        conferenceName: ''
+        creators:
+        -   creatorType: author
+            firstName: Majid
+            lastName: Mohammadi
+        -   creatorType: author
+            firstName: Krikamol
+            lastName: Muandet
+        -   creatorType: author
+            firstName: Ilaria
+            lastName: Tiddi
+        -   creatorType: author
+            firstName: Annette ten
+            lastName: Teije
+        -   creatorType: author
+            firstName: Siu Lun
+            lastName: Chau
+        -   creatorType: editor
+            firstName: Sven
+            lastName: Koenig
+        -   creatorType: editor
+            firstName: Chad
+            lastName: Jenkins
+        -   creatorType: editor
+            firstName: Matthew E.
+            lastName: Taylor
+        date: '2026'
+        dateAdded: '2026-12-07T16:01:54Z'
+        dateModified: '2026-12-07T16:01:54Z'
+        eventPlace: ''
+        extra: ''
+        issue: ''
+        itemType: conferencePaper
+        key: BKJLQ9WG
+        language: ''
+        libraryCatalog: ''
+        numberOfVolumes: ''
+        pages: 24414–24421
+        place: ''
+        proceedingsTitle: Fortieth AAAI Conference on Artificial Intelligence, Thirty-Eighth
+            Conference on Innovative Applications of Artificial Intelligence, Sixteenth
+            Symposium on Educational Advances in Artificial Intelligence, AAAI 2026,
+            Singapore, January 20-27, 2026
+        publisher: AAAI Press
+        relations: {}
+        rights: ''
+        series: ''
+        seriesNumber: ''
+        shortTitle: ''
+        tags: []
+        title: Exact Shapley Attributions in Quadratic-time for FANOVA Gaussian Processes
+        url: https://doi.org/10.1609/aaai.v40i29.39623
+        version: 1605
+        volume: ''
+    key: BKJLQ9WG
+    library:
+        id: 4989916
+        links:
+            alternate:
+                href: https://www.zotero.org/groups/lrvu-publications
+                type: text/html
+        name: lrvu-publications
+        type: group
+    links:
+        alternate:
+            href: https://www.zotero.org/groups/lrvu-publications/items/BKJLQ9WG
+            type: text/html
+        self:
+            href: https://api.zotero.org/groups/4989916/items/BKJLQ9WG
+            type: application/json
+    meta:
+        createdByUser:
+            id: 11405446
+            links:
+                alternate:
+                    href: https://www.zotero.org/annettetenteije
+                    type: text/html
+            name: ''
+            username: annettetenteije
+        creatorSummary: Mohammadi et al.
+        lastModifiedByUser:
+            id: 6261094
+            links:
+                alternate:
+                    href: https://www.zotero.org/hemile
+                    type: text/html
+            name: ''
+            username: hemile
+        numChildren: 0
+        parsedDate: '2026'
+    version: 1605
+-   data:
+        DOI: 10.48550/ARXIV.2604.00628
+        ISSN: ''
+        PMCID: ''
+        PMID: ''
+        abstractNote: ''
+        accessDate: ''
+        archive: ''
+        archiveLocation: ''
+        callNumber: ''
+        citationKey: vogelgesangStretchBotNeuroSymbolicFramework2026
+        collections: []
+        creators:
+        -   creatorType: author
+            firstName: Luca
+            lastName: Vogelgesang
+        -   creatorType: author
+            firstName: Ahmed Mehdi
+            lastName: Soltani
+        -   creatorType: author
+            firstName: Mohammadhossein
+            lastName: Khojasteh
+        -   creatorType: author
+            firstName: Xinrui
+            lastName: Zu
+        -   creatorType: author
+            firstName: Stefano De
+            lastName: Giorgis
+        -   creatorType: author
+            firstName: Madalina
+            lastName: Croitoru
+        -   creatorType: author
+            firstName: Filip
+            lastName: Ilievski
+        date: '2026'
+        dateAdded: '2026-12-07T16:01:24Z'
+        dateModified: '2026-12-07T16:01:24Z'
+        extra: 'arXiv: 2604.00628'
+        issue: ''
+        itemType: journalArticle
+        journalAbbreviation: ''
+        key: 69PVC7WH
+        language: ''
+        libraryCatalog: ''
+        pages: ''
+        partNumber: ''
+        partTitle: ''
+        place: ''
+        publicationTitle: CoRR
+        publisher: ''
+        relations: {}
+        rights: ''
+        section: ''
+        series: ''
+        seriesText: ''
+        seriesTitle: ''
+        shortTitle: ''
+        tags: []
+        title: 'StretchBot: A Neuro-Symbolic Framework for Adaptive Guidance with
+            Assistive Robots'
+        url: https://doi.org/10.48550/arXiv.2604.00628
+        version: 1603
+        volume: abs/2604.00628
+    key: 69PVC7WH
+    library:
+        id: 4989916
+        links:
+            alternate:
+                href: https://www.zotero.org/groups/lrvu-publications
+                type: text/html
+        name: lrvu-publications
+        type: group
+    links:
+        alternate:
+            href: https://www.zotero.org/groups/lrvu-publications/items/69PVC7WH
+            type: text/html
+        self:
+            href: https://api.zotero.org/groups/4989916/items/69PVC7WH
+            type: application/json
+    meta:
+        createdByUser:
+            id: 14757354
+            links:
+                alternate:
+                    href: https://www.zotero.org/mhkhojasteh
+                    type: text/html
+            name: ''
+            username: mhkhojasteh
+        creatorSummary: Vogelgesang et al.
+        lastModifiedByUser:
+            id: 6261094
+            links:
+                alternate:
+                    href: https://www.zotero.org/hemile
+                    type: text/html
+            name: ''
+            username: hemile
+        numChildren: 0
+        parsedDate: '2026'
+    version: 1603
+-   data:
+        DOI: 10.48550/ARXIV.2603.29997
+        ISSN: ''
+        PMCID: ''
+        PMID: ''
+        abstractNote: ''
+        accessDate: ''
+        archive: ''
+        archiveLocation: ''
+        callNumber: ''
+        citationKey: khojastehEnhancingStructuralMapping2026
+        collections: []
+        creators:
+        -   creatorType: author
+            firstName: Mohammadhossein
+            lastName: Khojasteh
+        -   creatorType: author
+            firstName: Yifan
+            lastName: Jiang
+        -   creatorType: author
+            firstName: Stefano De
+            lastName: Giorgis
+        -   creatorType: author
+            firstName: Frank van
+            lastName: Harmelen
+        -   creatorType: author
+            firstName: Filip
+            lastName: Ilievski
+        date: '2026'
+        dateAdded: '2026-12-07T16:00:52Z'
+        dateModified: '2026-12-07T16:00:52Z'
+        extra: 'arXiv: 2603.29997'
+        issue: ''
+        itemType: journalArticle
+        journalAbbreviation: ''
+        key: FBETI32T
+        language: ''
+        libraryCatalog: ''
+        pages: ''
+        partNumber: ''
+        partTitle: ''
+        place: ''
+        publicationTitle: CoRR
+        publisher: ''
+        relations: {}
+        rights: ''
+        section: ''
+        series: ''
+        seriesText: ''
+        seriesTitle: ''
+        shortTitle: ''
+        tags: []
+        title: Enhancing Structural Mapping with LLM-derived Abstractions for Analogical
+            Reasoning in Narratives
+        url: https://doi.org/10.48550/arXiv.2603.29997
+        version: 1601
+        volume: abs/2603.29997
+    key: FBETI32T
+    library:
+        id: 4989916
+        links:
+            alternate:
+                href: https://www.zotero.org/groups/lrvu-publications
+                type: text/html
+        name: lrvu-publications
+        type: group
+    links:
+        alternate:
+            href: https://www.zotero.org/groups/lrvu-publications/items/FBETI32T
+            type: text/html
+        self:
+            href: https://api.zotero.org/groups/4989916/items/FBETI32T
+            type: application/json
+    meta:
+        createdByUser:
+            id: 14757354
+            links:
+                alternate:
+                    href: https://www.zotero.org/mhkhojasteh
+                    type: text/html
+            name: ''
+            username: mhkhojasteh
+        creatorSummary: Khojasteh et al.
+        lastModifiedByUser:
+            id: 6261094
+            links:
+                alternate:
+                    href: https://www.zotero.org/hemile
+                    type: text/html
+            name: ''
+            username: hemile
+        numChildren: 0
+        parsedDate: '2026'
+    version: 1601
+-   data:
+        DOI: 10.1145/3799682.3840614
+        ISBN: 979-8-4007-2539-5
+        ISSN: ''
+        abstractNote: ''
+        accessDate: '2026-12-07T16:00:21Z'
+        archive: ''
+        archiveLocation: ''
+        callNumber: ''
+        citationKey: vanbakelTheoreticalFrameworkEfficient2026
+        collections: []
+        conferenceName: 'CIKM ''26: The 35th ACM International Conference on Information
+            and Knowledge Management'
+        creators:
+        -   creatorType: author
+            firstName: Ruud
+            lastName: Van Bakel
+        -   creatorType: author
+            firstName: Till
+            lastName: Blume
+        -   creatorType: author
+            firstName: Michael
+            lastName: Cochez
+        -   creatorType: author
+            firstName: David
+            lastName: Richerby
+        -   creatorType: author
+            firstName: Ansgar
+            lastName: Scherp
+        date: '2026-11-07'
+        dateAdded: '2026-12-07T16:00:21Z'
+        dateModified: '2026-12-07T16:00:21Z'
+        eventPlace: ''
+        extra: ''
+        issue: ''
+        itemType: conferencePaper
+        key: 8DF4Q425
+        language: en
+        libraryCatalog: DOI.org (Crossref)
+        numberOfVolumes: ''
+        pages: 4740-4751
+        place: Rome Italy
+        proceedingsTitle: Proceedings of the 35th ACM International Conference on
+            Information and Knowledge Management
+        publisher: ACM
+        relations: {}
+        rights: ''
+        series: ''
+        seriesNumber: ''
+        shortTitle: ''
+        tags: []
+        title: A Theoretical Framework and Efficient Algorithm for Computing Condensed
+            Multi-Level Bisimulation Graph Summaries
+        url: https://dl.acm.org/doi/10.1145/3799682.3840614
+        version: 1599
+        volume: ''
+    key: 8DF4Q425
+    library:
+        id: 4989916
+        links:
+            alternate:
+                href: https://www.zotero.org/groups/lrvu-publications
+                type: text/html
+        name: lrvu-publications
+        type: group
+    links:
+        alternate:
+            href: https://www.zotero.org/groups/lrvu-publications/items/8DF4Q425
+            type: text/html
+        self:
+            href: https://api.zotero.org/groups/4989916/items/8DF4Q425
+            type: application/json
+    meta:
+        createdByUser:
+            id: 13137784
+            links:
+                alternate:
+                    href: https://www.zotero.org/romyvos
+                    type: text/html
+            name: ''
+            username: romyvos
+        creatorSummary: Van Bakel et al.
+        lastModifiedByUser:
+            id: 6261094
+            links:
+                alternate:
+                    href: https://www.zotero.org/hemile
+                    type: text/html
+            name: ''
+            username: hemile
+        numChildren: 0
+        parsedDate: '2026-11-07'
+    version: 1599
+-   data:
+        DOI: 10.48550/ARXIV.2608.04285
+        ISSN: ''
+        PMCID: ''
+        PMID: ''
+        abstractNote: ''
+        accessDate: ''
+        archive: ''
+        archiveLocation: ''
+        callNumber: ''
+        citationKey: chiattiRAILPrinciplesNeurosymbolic2026
+        collections: []
+        creators:
+        -   creatorType: author
+            firstName: Agnese
+            lastName: Chiatti
+        -   creatorType: author
+            firstName: Michael
+            lastName: Cochez
+        -   creatorType: author
+            firstName: Cristina
+            lastName: Cornelio
+        -   creatorType: author
+            firstName: Sebastijan
+            lastName: Dumancic
+        -   creatorType: author
+            firstName: Artur d'Avila
+            lastName: Garcez
+        -   creatorType: author
+            firstName: Luís C.
+            lastName: Lamb
+        -   creatorType: author
+            firstName: Lia
+            lastName: Morra
+        -   creatorType: author
+            firstName: Mathias
+            lastName: Niepert
+        -   creatorType: author
+            firstName: Robert
+            lastName: Peharz
+        -   creatorType: author
+            firstName: Alberto
+            lastName: Speranzon
+        -   creatorType: author
+            firstName: Maarten
+            lastName: Stol
+        -   creatorType: author
+            firstName: Annette ten
+            lastName: Teije
+        -   creatorType: author
+            firstName: Thiviyan
+            lastName: Thanapalasingam
+        -   creatorType: author
+            firstName: Frank van
+            lastName: Harmelen
+        -   creatorType: author
+            firstName: Emile van
+            lastName: Krieken
+        -   creatorType: author
+            firstName: Antonio
+            lastName: Vergari
+        -   creatorType: author
+            firstName: Benjie
+            lastName: Wang
+        date: '2026'
+        dateAdded: '2026-12-07T15:59:41Z'
+        dateModified: '2026-12-07T15:59:41Z'
+        extra: 'arXiv: 2608.04285'
+        issue: ''
+        itemType: journalArticle
+        journalAbbreviation: ''
+        key: RFVQAA4C
+        language: ''
+        libraryCatalog: ''
+        pages: ''
+        partNumber: ''
+        partTitle: ''
+        place: ''
+        publicationTitle: CoRR
+        publisher: ''
+        relations: {}
+        rights: ''
+        section: ''
+        series: ''
+        seriesText: ''
+        seriesTitle: ''
+        shortTitle: ''
+        tags: []
+        title: 'The RAIL Principles for Neurosymbolic AI: Reasoning, Assurances, Interfacing
+            and Learning'
+        url: https://doi.org/10.48550/arXiv.2608.04285
+        version: 1597
+        volume: abs/2608.04285
+    key: RFVQAA4C
+    library:
+        id: 4989916
+        links:
+            alternate:
+                href: https://www.zotero.org/groups/lrvu-publications
+                type: text/html
+        name: lrvu-publications
+        type: group
+    links:
+        alternate:
+            href: https://www.zotero.org/groups/lrvu-publications/items/RFVQAA4C
+            type: text/html
+        self:
+            href: https://api.zotero.org/groups/4989916/items/RFVQAA4C
+            type: application/json
+    meta:
+        createdByUser:
+            id: 11405446
+            links:
+                alternate:
+                    href: https://www.zotero.org/annettetenteije
+                    type: text/html
+            name: ''
+            username: annettetenteije
+        creatorSummary: Chiatti et al.
+        lastModifiedByUser:
+            id: 6261094
+            links:
+                alternate:
+                    href: https://www.zotero.org/hemile
+                    type: text/html
+            name: ''
+            username: hemile
+        numChildren: 0
+        parsedDate: '2026'
+    version: 1597
+-   data:
+        DOI: ''
+        ISBN: ''
+        ISSN: ''
+        abstractNote: ''
+        accessDate: ''
+        archive: ''
+        archiveLocation: ''
+        callNumber: ''
+        citationKey: DBLP:conf/ansya/KarabulutDGD25
+        collections: []
+        conferenceName: ''
+        creators:
+        -   creatorType: author
+            firstName: Erkan
+            lastName: Karabulut
+        -   creatorType: author
+            firstName: Daniel
+            lastName: Daza
+        -   creatorType: author
+            firstName: Paul
+            lastName: Groth
+        -   creatorType: author
+            firstName: Victoria
+            lastName: Degeler
+        -   creatorType: editor
+            firstName: Andrea
+            lastName: Agiollo
+        -   creatorType: editor
+            firstName: Enkeleda
+            lastName: Bardhi
+        -   creatorType: editor
+            firstName: Giovanni
+            lastName: Ciatto
+        -   creatorType: editor
+            firstName: Sebastijan
+            lastName: Dumancic
+        -   creatorType: editor
+            firstName: Giuseppe
+            lastName: Marra
+        date: '2025'
+        dateAdded: '2026-12-07T15:59:20Z'
+        dateModified: '2026-12-07T15:59:20Z'
+        eventPlace: ''
+        extra: 'tex.bibsource: dblp computer science bibliography, https://dblp.org
+
+            tex.timestamp: Wed, 29 Apr 2026 16:24:13 +0200'
+        issue: ''
+        itemType: conferencePaper
+        key: QBDJYCY5
+        language: ''
+        libraryCatalog: ''
+        numberOfVolumes: ''
+        pages: 105–113
+        place: ''
+        proceedingsTitle: Proceedings of the 1st international workshop on advanced
+            neuro-symbolic applications co-located with the 28th european conference
+            on artificial intelligence (ECAI 2025), bologna, italy, october 26, 2025
+        publisher: CEUR-WS.org
+        relations: {}
+        rights: ''
+        series: CEUR workshop proceedings
+        seriesNumber: ''
+        shortTitle: ''
+        tags: []
+        title: Discovering association rules in high-dimensional small tabular data
+        url: https://ceur-ws.org/Vol-4125/paper_26.pdf
+        version: 1593
+        volume: '4125'
+    key: QBDJYCY5
+    library:
+        id: 4989916
+        links:
+            alternate:
+                href: https://www.zotero.org/groups/lrvu-publications
+                type: text/html
+        name: lrvu-publications
+        type: group
+    links:
+        alternate:
+            href: https://www.zotero.org/groups/lrvu-publications/items/QBDJYCY5
+            type: text/html
+        self:
+            href: https://api.zotero.org/groups/4989916/items/QBDJYCY5
+            type: application/json
+    meta:
+        createdByUser:
+            id: 18057342
+            links:
+                alternate:
+                    href: https://www.zotero.org/shaur.gaur
+                    type: text/html
+            name: ''
+            username: Shaur.Gaur
+        creatorSummary: Karabulut et al.
+        numChildren: 1
+        parsedDate: '2025'
+    version: 1593
+-   data:
+        DOI: ''
+        ISBN: ''
+        ISSN: ''
+        abstractNote: ''
+        accessDate: ''
+        archive: ''
+        archiveLocation: ''
+        callNumber: ''
+        citationKey: Giorgis2026_MQUESTMemeQuestionUnderstandinga
+        collections: []
+        conferenceName: ''
+        creators:
+        -   creatorType: author
+            firstName: Stefano De
+            lastName: Giorgis
+        -   creatorType: author
+            firstName: Ting-Chih
+            lastName: Chen
+        -   creatorType: author
+            firstName: Filip
+            lastName: Ilievski
+        -   creatorType: editor
+            firstName: Hung-Yi
+            lastName: Lee
+        -   creatorType: editor
+            firstName: Sunipa
+            lastName: Dev
+        -   creatorType: editor
+            firstName: Junyi Jessy
+            lastName: Li
+        -   creatorType: editor
+            firstName: Desmond
+            lastName: Elliott
+        date: '2026'
+        dateAdded: '2026-12-07T15:59:07Z'
+        dateModified: '2026-12-07T15:59:07Z'
+        eventPlace: ''
+        extra: ''
+        issue: ''
+        itemType: conferencePaper
+        key: 4DS625F8
+        language: ''
+        libraryCatalog: ''
+        numberOfVolumes: ''
+        pages: 3759–3784
+        place: ''
+        proceedingsTitle: Proceedings of the 2026 Conference on Empirical Methods
+            in Natural Language Processing, EMNLP 2026, Budapest, Hungary, October
+            24-29, 2026
+        publisher: Association for Computational Linguistics
+        relations: {}
+        rights: ''
+        series: ''
+        seriesNumber: ''
+        shortTitle: ''
+        tags: []
+        title: M-QUEST - Meme Question-Understanding Evaluation on Semantics and Toxicity
+        url: https://aclanthology.org/2026.emnlp-main.164/
+        version: 1592
+        volume: ''
+    key: 4DS625F8
+    library:
+        id: 4989916
+        links:
+            alternate:
+                href: https://www.zotero.org/groups/lrvu-publications
+                type: text/html
+        name: lrvu-publications
+        type: group
+    links:
+        alternate:
+            href: https://www.zotero.org/groups/lrvu-publications/items/4DS625F8
+            type: text/html
+        self:
+            href: https://api.zotero.org/groups/4989916/items/4DS625F8
+            type: application/json
+    meta:
+        createdByUser:
+            id: 13135791
+            links:
+                alternate:
+                    href: https://www.zotero.org/filipilievski
+                    type: text/html
+            name: ''
+            username: filipilievski
+        creatorSummary: Giorgis et al.
+        lastModifiedByUser:
+            id: 18057342
+            links:
+                alternate:
+                    href: https://www.zotero.org/shaur.gaur
+                    type: text/html
+            name: ''
+            username: Shaur.Gaur
+        numChildren: 0
+        parsedDate: '2026'
+    version: 1592
+-   data:
+        DOI: 10.48550/ARXIV.2609.35942
+        ISSN: ''
+        PMCID: ''
+        PMID: ''
+        abstractNote: ''
+        accessDate: ''
+        archive: ''
+        archiveLocation: ''
+        callNumber: ''
+        citationKey: chenQuestionSpecificKnowledgeGraphs2026
+        collections: []
+        creators:
+        -   creatorType: author
+            firstName: Ting-Chih
+            lastName: Chen
+        -   creatorType: author
+            firstName: Emile van
+            lastName: Krieken
+        -   creatorType: author
+            firstName: Shujian
+            lastName: Yu
+        -   creatorType: author
+            firstName: Filip
+            lastName: Ilievski
+        date: '2026'
+        dateAdded: '2026-12-07T15:58:02Z'
+        dateModified: '2026-12-07T15:58:02Z'
+        extra: 'arXiv: 2609.35942'
+        issue: ''
+        itemType: journalArticle
+        journalAbbreviation: ''
+        key: 5AGA2JN7
+        language: ''
+        libraryCatalog: ''
+        pages: ''
+        partNumber: ''
+        partTitle: ''
+        place: ''
+        publicationTitle: CoRR
+        publisher: ''
+        relations: {}
+        rights: ''
+        section: ''
+        series: ''
+        seriesText: ''
+        seriesTitle: ''
+        shortTitle: ''
+        tags: []
+        title: Question-Specific Knowledge Graphs for Efficient Visual Reasoning
+        url: https://doi.org/10.48550/arXiv.2609.35942
+        version: 1589
+        volume: abs/2609.35942
+    key: 5AGA2JN7
+    library:
+        id: 4989916
+        links:
+            alternate:
+                href: https://www.zotero.org/groups/lrvu-publications
+                type: text/html
+        name: lrvu-publications
+        type: group
+    links:
+        alternate:
+            href: https://www.zotero.org/groups/lrvu-publications/items/5AGA2JN7
+            type: text/html
+        self:
+            href: https://api.zotero.org/groups/4989916/items/5AGA2JN7
+            type: application/json
+    meta:
+        createdByUser:
+            id: 18093083
+            links:
+                alternate:
+                    href: https://www.zotero.org/tcchen216
+                    type: text/html
+            name: ''
+            username: tcchen216
+        creatorSummary: Chen et al.
+        lastModifiedByUser:
+            id: 8249033
+            links:
+                alternate:
+                    href: https://www.zotero.org/f_hoppe
+                    type: text/html
+            name: Fabian Hoppe
+            username: f_hoppe
+        numChildren: 0
+        parsedDate: '2026'
+    version: 1589
+-   data:
+        DOI: ''
+        ISSN: ''
+        PMCID: ''
+        PMID: ''
+        abstractNote: ''
+        accessDate: ''
+        archive: ''
+        archiveLocation: ''
+        callNumber: ''
+        citationKey: Wang2026_StateCapacityNeural
+        collections: []
+        creators:
+        -   creatorType: author
+            firstName: Peng
+            lastName: Wang
+        -   creatorType: author
+            firstName: Hongjun
+            lastName: Liu
+        -   creatorType: author
+            firstName: Filip
+            lastName: Ilievski
+        -   creatorType: author
+            firstName: Lesya
+            lastName: Ganushchak
+        -   creatorType: author
+            firstName: Liye
+            lastName: Zou
+        -   creatorType: author
+            firstName: Steven
+            lastName: Laureys
+        -   creatorType: author
+            firstName: Fred
+            lastName: Paas
+        date: '2026'
+        dateAdded: '2026-12-07T15:57:29Z'
+        dateModified: '2026-12-07T15:57:29Z'
+        extra: ''
+        issue: ''
+        itemType: journalArticle
+        journalAbbreviation: ''
+        key: FLZHR6WK
+        language: ''
+        libraryCatalog: ''
+        pages: ''
+        partNumber: ''
+        partTitle: ''
+        place: ''
+        publicationTitle: Trends Open
+        publisher: Elsevier
+        relations: {}
+        rights: ''
+        section: ''
+        series: ''
+        seriesText: ''
+        seriesTitle: ''
+        shortTitle: ''
+        tags: []
+        title: State and capacity in neural models of cognition and consciousness
+        url: ''
+        version: 1588
+        volume: ''
+    key: FLZHR6WK
+    library:
+        id: 4989916
+        links:
+            alternate:
+                href: https://www.zotero.org/groups/lrvu-publications
+                type: text/html
+        name: lrvu-publications
+        type: group
+    links:
+        alternate:
+            href: https://www.zotero.org/groups/lrvu-publications/items/FLZHR6WK
+            type: text/html
+        self:
+            href: https://api.zotero.org/groups/4989916/items/FLZHR6WK
+            type: application/json
+    meta:
+        createdByUser:
+            id: 13135791
+            links:
+                alternate:
+                    href: https://www.zotero.org/filipilievski
+                    type: text/html
+            name: ''
+            username: filipilievski
+        creatorSummary: Wang et al.
+        lastModifiedByUser:
+            id: 18057342
+            links:
+                alternate:
+                    href: https://www.zotero.org/shaur.gaur
+                    type: text/html
+            name: ''
+            username: Shaur.Gaur
+        numChildren: 0
+        parsedDate: '2026'
+    version: 1588
+-   data:
+        DOI: ''
+        ISSN: ''
+        PMCID: ''
+        PMID: ''
+        abstractNote: ''
+        accessDate: ''
+        archive: ''
+        archiveLocation: ''
+        callNumber: ''
+        citationKey: Brunink2026_CountingStillCounts
+        collections: []
+        creators:
+        -   creatorType: author
+            firstName: Yannick
+            lastName: Brunink
+        -   creatorType: author
+            firstName: Daniel
+            lastName: Daza
+        -   creatorType: author
+            firstName: Yunjie
+            lastName: He
+        -   creatorType: author
+            firstName: Michael
+            lastName: Cochez
+        date: '2026'
+        dateAdded: '2026-12-07T15:57:06Z'
+        dateModified: '2026-12-07T15:57:06Z'
+        extra: ''
+        issue: ''
+        itemType: journalArticle
+        journalAbbreviation: ''
+        key: L2U964QF
+        language: ''
+        libraryCatalog: ''
+        pages: ''
+        partNumber: ''
+        partTitle: ''
+        place: ''
+        publicationTitle: Trans. Mach. Learn. Res.
+        publisher: ''
+        relations: {}
+        rights: ''
+        section: ''
+        series: ''
+        seriesText: ''
+        seriesTitle: ''
+        shortTitle: ''
+        tags: []
+        title: 'Counting Still Counts: Understanding Neural Complex Query Answering
+            Through Query Relaxation'
+        url: https://openreview.net/forum?id=YVFxB6bkeC
+        version: 1586
+        volume: '2026'
+    key: L2U964QF
+    library:
+        id: 4989916
+        links:
+            alternate:
+                href: https://www.zotero.org/groups/lrvu-publications
+                type: text/html
+        name: lrvu-publications
+        type: group
+    links:
+        alternate:
+            href: https://www.zotero.org/groups/lrvu-publications/items/L2U964QF
+            type: text/html
+        self:
+            href: https://api.zotero.org/groups/4989916/items/L2U964QF
+            type: application/json
+    meta:
+        createdByUser:
+            id: 13163396
+            links:
+                alternate:
+                    href: https://www.zotero.org/ybrunink
+                    type: text/html
+            name: ''
+            username: ybrunink
+        creatorSummary: Brunink et al.
+        lastModifiedByUser:
+            id: 18057342
+            links:
+                alternate:
+                    href: https://www.zotero.org/shaur.gaur
+                    type: text/html
+            name: ''
+            username: Shaur.Gaur
+        numChildren: 0
+        parsedDate: '2026'
+    version: 1586
+-   data:
+        DOI: 10.18653/V1/2026.ACL-LONG.1258
+        ISBN: ''
+        ISSN: ''
+        abstractNote: ''
+        accessDate: ''
+        archive: ''
+        archiveLocation: ''
+        callNumber: ''
+        citationKey: Guo2026_CaRLEMCostAwareReinforcement
+        collections: []
+        conferenceName: ''
+        creators:
+        -   creatorType: author
+            firstName: Chaohui
+            lastName: Guo
+        -   creatorType: author
+            firstName: Michel C. A.
+            lastName: Klein
+        -   creatorType: author
+            firstName: Zhisheng
+            lastName: Huang
+        -   creatorType: editor
+            firstName: Maria
+            lastName: Liakata
+        -   creatorType: editor
+            firstName: Viviane P.
+            lastName: Moreira
+        -   creatorType: editor
+            firstName: Jiajun
+            lastName: Zhang
+        -   creatorType: editor
+            firstName: David
+            lastName: Jurgens
+        date: '2026'
+        dateAdded: '2026-12-07T15:54:37Z'
+        dateModified: '2026-12-07T15:54:37Z'
+        eventPlace: ''
+        extra: ''
+        issue: ''
+        itemType: conferencePaper
+        key: VZJ5DMYH
+        language: ''
+        libraryCatalog: ''
+        numberOfVolumes: ''
+        pages: 27281–27293
+        place: ''
+        proceedingsTitle: 'Proceedings of the 64th Annual Meeting of the Association
+            for Computational Linguistics (Volume 1: Long Papers), ACL 2026, San Diego,
+            California, United States, July 2-7, 2026'
+        publisher: Association for Computational Linguistics
+        relations: {}
+        rights: ''
+        series: ''
+        seriesNumber: ''
+        shortTitle: ''
+        tags: []
+        title: 'CaRL-EM: Cost-Aware Reinforcement Learning for Entity Matching with
+            LLMs'
+        url: https://doi.org/10.18653/v1/2026.acl-long.1258
+        version: 1577
+        volume: ''
+    key: VZJ5DMYH
+    library:
+        id: 4989916
+        links:
+            alternate:
+                href: https://www.zotero.org/groups/lrvu-publications
+                type: text/html
+        name: lrvu-publications
+        type: group
+    links:
+        alternate:
+            href: https://www.zotero.org/groups/lrvu-publications/items/VZJ5DMYH
+            type: text/html
+        self:
+            href: https://api.zotero.org/groups/4989916/items/VZJ5DMYH
+            type: application/json
+    meta:
+        createdByUser:
+            id: 13137509
+            links:
+                alternate:
+                    href: https://www.zotero.org/chaohui.guo.cn
+                    type: text/html
+            name: Chaohui Guo
+            username: chaohui.guo.cn
+        creatorSummary: Guo et al.
+        lastModifiedByUser:
+            id: 18057342
+            links:
+                alternate:
+                    href: https://www.zotero.org/shaur.gaur
+                    type: text/html
+            name: ''
+            username: Shaur.Gaur
+        numChildren: 0
+        parsedDate: '2026'
+    version: 1577
+-   data:
+        DOI: 10.48550/ARXIV.2606.21943
+        ISSN: ''
+        PMCID: ''
+        PMID: ''
+        abstractNote: ''
+        accessDate: ''
+        archive: ''
+        archiveLocation: ''
+        callNumber: ''
+        citationKey: Yang2026_ModularizedReinforcementLearning
+        collections: []
+        creators:
+        -   creatorType: author
+            firstName: Zhao
+            lastName: Yang
+        -   creatorType: author
+            firstName: Yuxuan
+            lastName: Jiang
+        -   creatorType: author
+            firstName: Ting-Chih
+            lastName: Chen
+        -   creatorType: author
+            firstName: Lincen
+            lastName: Yang
+        -   creatorType: author
+            firstName: Annie
+            lastName: Wong
+        -   creatorType: author
+            firstName: Chao
+            lastName: Gao
+        -   creatorType: author
+            firstName: Jacob E.
+            lastName: Kooi
+        -   creatorType: author
+            firstName: Zhong
+            lastName: Li
+        -   creatorType: author
+            firstName: Jiayang
+            lastName: Shi
+        -   creatorType: author
+            firstName: Kevin
+            lastName: Qiu
+        -   creatorType: author
+            firstName: Qi
+            lastName: Huang
+        -   creatorType: author
+            firstName: Xinrui
+            lastName: Zu
+        -   creatorType: author
+            firstName: Shiping
+            lastName: Yang
+        -   creatorType: author
+            firstName: Hengyuan
+            lastName: Zhang
+        -   creatorType: author
+            firstName: Ngai
+            lastName: Wong
+        -   creatorType: author
+            firstName: Filip
+            lastName: Ilievski
+        -   creatorType: author
+            firstName: Shujian
+            lastName: Yu
+        -   creatorType: author
+            firstName: Aske
+            lastName: Plaat
+        -   creatorType: author
+            firstName: Zhaochun
+            lastName: Ren
+        -   creatorType: author
+            firstName: Mark
+            lastName: Hoogendoorn
+        -   creatorType: author
+            firstName: Vincent
+            lastName: François-Lavet
+        date: '2026'
+        dateAdded: '2026-12-07T15:54:15Z'
+        dateModified: '2026-12-07T15:54:15Z'
+        extra: 'arXiv: 2606.21943'
+        issue: ''
+        itemType: journalArticle
+        journalAbbreviation: ''
+        key: W43RISVH
+        language: ''
+        libraryCatalog: ''
+        pages: ''
+        partNumber: ''
+        partTitle: ''
+        place: ''
+        publicationTitle: CoRR
+        publisher: ''
+        relations: {}
+        rights: ''
+        section: ''
+        series: ''
+        seriesText: ''
+        seriesTitle: ''
+        shortTitle: ''
+        tags: []
+        title: 'Modularized Reinforcement Learning on LLMs: From MDP Creation to Exploration
+            and Learning'
+        url: https://doi.org/10.48550/arXiv.2606.21943
+        version: 1576
+        volume: abs/2606.21943
+    key: W43RISVH
+    library:
+        id: 4989916
+        links:
+            alternate:
+                href: https://www.zotero.org/groups/lrvu-publications
+                type: text/html
+        name: lrvu-publications
+        type: group
+    links:
+        alternate:
+            href: https://www.zotero.org/groups/lrvu-publications/items/W43RISVH
+            type: text/html
+        self:
+            href: https://api.zotero.org/groups/4989916/items/W43RISVH
+            type: application/json
+    meta:
+        createdByUser:
+            id: 18093083
+            links:
+                alternate:
+                    href: https://www.zotero.org/tcchen216
+                    type: text/html
+            name: ''
+            username: tcchen216
+        creatorSummary: Yang et al.
+        lastModifiedByUser:
+            id: 18057342
+            links:
+                alternate:
+                    href: https://www.zotero.org/shaur.gaur
+                    type: text/html
+            name: ''
+            username: Shaur.Gaur
+        numChildren: 0
+        parsedDate: '2026'
+    version: 1576
+-   data:
+        DOI: ''
+        ISSN: ''
+        PMCID: ''
+        PMID: ''
+        abstractNote: ''
+        accessDate: ''
+        archive: ''
+        archiveLocation: ''
+        callNumber: ''
+        citationKey: Zhang2026_ExploringPerceptualLimitations
+        collections: []
+        creators:
+        -   creatorType: author
+            firstName: Jiarui
+            lastName: Zhang
+        -   creatorType: author
+            firstName: Jinyi
+            lastName: Hu
+        -   creatorType: author
+            firstName: Mahyar
+            lastName: Khayatkhoei
+        -   creatorType: author
+            firstName: Filip
+            lastName: Ilievski
+        -   creatorType: author
+            firstName: Maosong
+            lastName: Sun
+        date: '2026'
+        dateAdded: '2026-12-07T15:54:03Z'
+        dateModified: '2026-12-07T15:54:03Z'
+        extra: ''
+        issue: ''
+        itemType: journalArticle
+        journalAbbreviation: ''
+        key: WI5E5H9U
+        language: ''
+        libraryCatalog: ''
+        pages: ''
+        partNumber: ''
+        partTitle: ''
+        place: ''
+        publicationTitle: Trans. Mach. Learn. Res.
+        publisher: ''
+        relations: {}
+        rights: ''
+        section: ''
+        series: ''
+        seriesText: ''
+        seriesTitle: ''
+        shortTitle: ''
+        tags: []
+        title: Exploring Perceptual Limitations of Multimodal LLMs on Small Visual
+            Objects
+        url: https://openreview.net/forum?id=D8MjYW8m35
+        version: 1572
+        volume: '2026'
+    key: WI5E5H9U
+    library:
+        id: 4989916
+        links:
+            alternate:
+                href: https://www.zotero.org/groups/lrvu-publications
+                type: text/html
+        name: lrvu-publications
+        type: group
+    links:
+        alternate:
+            href: https://www.zotero.org/groups/lrvu-publications/items/WI5E5H9U
+            type: text/html
+        self:
+            href: https://api.zotero.org/groups/4989916/items/WI5E5H9U
+            type: application/json
+    meta:
+        createdByUser:
+            id: 13135791
+            links:
+                alternate:
+                    href: https://www.zotero.org/filipilievski
+                    type: text/html
+            name: ''
+            username: filipilievski
+        creatorSummary: Zhang et al.
+        lastModifiedByUser:
+            id: 18057342
+            links:
+                alternate:
+                    href: https://www.zotero.org/shaur.gaur
+                    type: text/html
+            name: ''
+            username: Shaur.Gaur
+        numChildren: 0
+        parsedDate: '2026'
+    version: 1572
+-   data:
+        DOI: 10.1109/ICSA-C68850.2026.00040
+        ISBN: 979-8-3315-7787-2
+        ISSN: ''
+        abstractNote: ''
+        accessDate: '2026-11-20T16:16:19Z'
+        archive: ''
+        archiveLocation: ''
+        callNumber: ''
+        citationKey: Gaur2026_DesignDecisionGuidance
+        collections: []
+        conferenceName: 2026 IEEE 23rd International Conference on Software Architecture
+            (ICSA)
+        creators:
+        -   creatorType: author
+            firstName: Shaurya
+            lastName: Gaur
+        date: 6/2026
+        dateAdded: '2026-11-20T16:16:19Z'
+        dateModified: '2026-12-07T15:53:14Z'
+        eventPlace: ''
+        extra: ''
+        issue: ''
+        itemType: conferencePaper
+        key: HP9UUNUA
+        language: ''
+        libraryCatalog: DOI.org (Crossref)
+        numberOfVolumes: ''
+        pages: 151-156
+        place: Amsterdam, Netherlands
+        proceedingsTitle: 2026 IEEE 23rd International Conference on Software Architecture
+            Companion (ICSA-C)
+        publisher: IEEE
+        relations: {}
+        rights: https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html
+        series: ''
+        seriesNumber: ''
+        shortTitle: ''
+        tags: []
+        title: Design Decision Guidance for Human-Centric Ai Systems
+        url: https://ieeexplore.ieee.org/document/11641228/
+        version: 1560
+        volume: ''
+    key: HP9UUNUA
+    library:
+        id: 4989916
+        links:
+            alternate:
+                href: https://www.zotero.org/groups/lrvu-publications
+                type: text/html
+        name: lrvu-publications
+        type: group
+    links:
+        alternate:
+            href: https://www.zotero.org/groups/lrvu-publications/items/HP9UUNUA
+            type: text/html
+        self:
+            href: https://api.zotero.org/groups/4989916/items/HP9UUNUA
+            type: application/json
+    meta:
+        createdByUser:
+            id: 18057342
+            links:
+                alternate:
+                    href: https://www.zotero.org/shaur.gaur
+                    type: text/html
+            name: ''
+            username: Shaur.Gaur
+        creatorSummary: Gaur
+        numChildren: 0
+        parsedDate: '2026'
+    version: 1560
+-   data:
+        DOI: ''
+        ISBN: ''
+        ISSN: ''
+        abstractNote: ''
+        accessDate: ''
+        archive: ''
+        archiveLocation: ''
+        callNumber: ''
+        citationKey: harmelenKeynoteDesignPatterns2026
+        collections: []
+        conferenceName: ''
+        creators:
+        -   creatorType: author
+            firstName: Frank van
+            lastName: Harmelen
+        -   creatorType: editor
+            firstName: Rita Torres de
+            lastName: Sousa
+        -   creatorType: editor
+            firstName: Michel
+            lastName: Dumontier
+        -   creatorType: editor
+            firstName: Ali
+            lastName: Hasnain
+        date: '2026'
+        dateAdded: '2026-12-07T15:11:49Z'
+        dateModified: '2026-12-07T15:11:49Z'
+        eventPlace: ''
+        extra: ''
+        issue: ''
+        itemType: conferencePaper
+        key: F6F4CQVR
+        language: ''
+        libraryCatalog: ''
+        numberOfVolumes: ''
+        pages: ''
+        place: ''
+        proceedingsTitle: 'Proceedings of the 9th Workshop on Semantic Web solutions
+            for large-scale biomedical data analytics co-located with The ESWC 2026:
+            Extended Semantic Web Conference (ESWC 2026), Dubrovnik, Croatia, May
+            10, 2026'
+        publisher: CEUR-WS.org
+        relations: {}
+        rights: ''
+        series: CEUR Workshop Proceedings
+        seriesNumber: ''
+        shortTitle: ''
+        tags: []
+        title: 'Keynote: Design patterns for neuro-symbolic medical decision support
+            systems'
+        url: https://ceur-ws.org/Vol-4207/keynote1.pdf
+        version: 1558
+        volume: '4207'
+    key: F6F4CQVR
+    library:
+        id: 4989916
+        links:
+            alternate:
+                href: https://www.zotero.org/groups/lrvu-publications
+                type: text/html
+        name: lrvu-publications
+        type: group
+    links:
+        alternate:
+            href: https://www.zotero.org/groups/lrvu-publications/items/F6F4CQVR
+            type: text/html
+        self:
+            href: https://api.zotero.org/groups/4989916/items/F6F4CQVR
+            type: application/json
+    meta:
+        createdByUser:
+            id: 11114839
+            links:
+                alternate:
+                    href: https://www.zotero.org/frank.van.harmelen
+                    type: text/html
+            name: Frank van Harmelen
+            username: Frank.van.Harmelen
+        creatorSummary: Harmelen
+        lastModifiedByUser:
+            id: 6261094
+            links:
+                alternate:
+                    href: https://www.zotero.org/hemile
+                    type: text/html
+            name: ''
+            username: hemile
+        numChildren: 0
+        parsedDate: '2026'
+    version: 1558
+-   data:
+        DOI: ''
+        ISBN: ''
+        ISSN: ''
+        abstractNote: ''
+        accessDate: ''
+        archive: ''
+        archiveLocation: ''
+        callNumber: ''
+        citationKey: harmelenLooselyCoupledArchitectures2026
+        collections: []
+        conferenceName: ''
+        creators:
+        -   creatorType: author
+            firstName: Frank van
+            lastName: Harmelen
+        -   creatorType: editor
+            firstName: Ana Paula
+            lastName: Rocha
+        -   creatorType: editor
+            firstName: Mattias
+            lastName: Wahde
+        -   creatorType: editor
+            firstName: H. Jaap van den
+            lastName: Herik
+        date: '2026'
+        dateAdded: '2026-12-07T15:11:20Z'
+        dateModified: '2026-12-07T15:11:20Z'
+        eventPlace: ''
+        extra: ''
+        issue: ''
+        itemType: conferencePaper
+        key: FTEFE3ZP
+        language: ''
+        libraryCatalog: ''
+        numberOfVolumes: ''
+        pages: '7'
+        place: ''
+        proceedingsTitle: Proceedings of the 18th International Conference on Agents
+            and Artificial Intelligence, ICAART 2026 - Volume 1, Marbella, Spain,
+            March 5-7, 2026
+        publisher: SCITEPRESS
+        relations: {}
+        rights: ''
+        series: ''
+        seriesNumber: ''
+        shortTitle: ''
+        tags: []
+        title: 'Loosely Coupled Architectures for Neuro-symbolic Systems: Combining
+            Learning and Reasoning'
+        url: ''
+        version: 1556
+        volume: ''
+    key: FTEFE3ZP
+    library:
+        id: 4989916
+        links:
+            alternate:
+                href: https://www.zotero.org/groups/lrvu-publications
+                type: text/html
+        name: lrvu-publications
+        type: group
+    links:
+        alternate:
+            href: https://www.zotero.org/groups/lrvu-publications/items/FTEFE3ZP
+            type: text/html
+        self:
+            href: https://api.zotero.org/groups/4989916/items/FTEFE3ZP
+            type: application/json
+    meta:
+        createdByUser:
+            id: 11114839
+            links:
+                alternate:
+                    href: https://www.zotero.org/frank.van.harmelen
+                    type: text/html
+            name: Frank van Harmelen
+            username: Frank.van.Harmelen
+        creatorSummary: Harmelen
+        lastModifiedByUser:
+            id: 6261094
+            links:
+                alternate:
+                    href: https://www.zotero.org/hemile
+                    type: text/html
+            name: ''
+            username: hemile
+        numChildren: 0
+        parsedDate: '2026'
+    version: 1556
+-   data:
+        DOI: ''
+        ISSN: ''
+        PMCID: ''
+        PMID: ''
+        abstractNote: ''
+        accessDate: ''
+        archive: ''
+        archiveLocation: ''
+        callNumber: ''
+        citationKey: sauterACTIVAAmortizedCausal2026
+        collections: []
+        creators:
+        -   creatorType: author
+            firstName: Andreas W. M.
+            lastName: Sauter
+        -   creatorType: author
+            firstName: Saber
+            lastName: Salehkaleybar
+        -   creatorType: author
+            firstName: Frank van
+            lastName: Harmelen
+        -   creatorType: author
+            firstName: Aske
+            lastName: Plaat
+        -   creatorType: author
+            firstName: Erman
+            lastName: Acar
+        date: '2026'
+        dateAdded: '2026-12-07T15:10:47Z'
+        dateModified: '2026-12-07T15:10:47Z'
+        extra: ''
+        issue: ''
+        itemType: journalArticle
+        journalAbbreviation: ''
+        key: LXTREBRA
+        language: ''
+        libraryCatalog: ''
+        pages: ''
+        partNumber: ''
+        partTitle: ''
+        place: ''
+        publicationTitle: Trans. Mach. Learn. Res.
+        publisher: ''
+        relations: {}
+        rights: ''
+        section: ''
+        series: ''
+        seriesText: ''
+        seriesTitle: ''
+        shortTitle: ''
+        tags: []
+        title: 'ACTIVA: Amortized Causal Effect Estimation via Variational Autoencoders'
+        url: https://openreview.net/forum?id=819pIIPuVl
+        version: 1554
+        volume: '2026'
+    key: LXTREBRA
+    library:
+        id: 4989916
+        links:
+            alternate:
+                href: https://www.zotero.org/groups/lrvu-publications
+                type: text/html
+        name: lrvu-publications
+        type: group
+    links:
+        alternate:
+            href: https://www.zotero.org/groups/lrvu-publications/items/LXTREBRA
+            type: text/html
+        self:
+            href: https://api.zotero.org/groups/4989916/items/LXTREBRA
+            type: application/json
+    meta:
+        createdByUser:
+            id: 11114839
+            links:
+                alternate:
+                    href: https://www.zotero.org/frank.van.harmelen
+                    type: text/html
+            name: Frank van Harmelen
+            username: Frank.van.Harmelen
+        creatorSummary: Sauter et al.
+        lastModifiedByUser:
+            id: 6261094
+            links:
+                alternate:
+                    href: https://www.zotero.org/hemile
+                    type: text/html
+            name: ''
+            username: hemile
+        numChildren: 0
+        parsedDate: '2026'
+    version: 1554
+-   data:
         accessDate: ''
         charset: ''
         collections: []
@@ -583,78 +3362,6 @@
         parsedDate: '2026-10-19'
     version: 1494
 -   data:
-        DOI: 10.1109/ICSA-C68850.2026.00040
-        ISBN: 979-8-3315-7787-2
-        ISSN: ''
-        abstractNote: ''
-        accessDate: '2026-11-20T16:16:19Z'
-        archive: ''
-        archiveLocation: ''
-        callNumber: ''
-        citationKey: Gaur2026_DesignDecisionGuidance
-        collections: []
-        conferenceName: 2026 IEEE 23rd International Conference on Software Architecture
-            Companion (ICSA-C)
-        creators:
-        -   creatorType: author
-            firstName: Shaurya
-            lastName: Gaur
-        date: 6/2026
-        dateAdded: '2026-11-20T16:16:19Z'
-        dateModified: '2026-11-20T16:16:19Z'
-        eventPlace: ''
-        extra: ''
-        issue: ''
-        itemType: conferencePaper
-        key: HP9UUNUA
-        language: ''
-        libraryCatalog: DOI.org (Crossref)
-        numberOfVolumes: ''
-        pages: 151-156
-        place: Amsterdam, Netherlands
-        proceedingsTitle: 2026 IEEE 23rd International Conference on Software Architecture
-            Companion (ICSA-C)
-        publisher: IEEE
-        relations: {}
-        rights: https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html
-        series: ''
-        seriesNumber: ''
-        shortTitle: ''
-        tags: []
-        title: Design Decision Guidance for Human-Centric Ai Systems
-        url: https://ieeexplore.ieee.org/document/11641228/
-        version: 1484
-        volume: ''
-    key: HP9UUNUA
-    library:
-        id: 4989916
-        links:
-            alternate:
-                href: https://www.zotero.org/groups/lrvu-publications
-                type: text/html
-        name: lrvu-publications
-        type: group
-    links:
-        alternate:
-            href: https://www.zotero.org/groups/lrvu-publications/items/HP9UUNUA
-            type: text/html
-        self:
-            href: https://api.zotero.org/groups/4989916/items/HP9UUNUA
-            type: application/json
-    meta:
-        createdByUser:
-            id: 18057342
-            links:
-                alternate:
-                    href: https://www.zotero.org/shaur.gaur
-                    type: text/html
-            name: ''
-            username: Shaur.Gaur
-        creatorSummary: Gaur
-        numChildren: 0
-        parsedDate: '2026'
-    version: 1484
--   data:
         DOI: ''
         ISBN: ''
         ISSN: ''
@@ -1049,164 +3756,6 @@
         numChildren: 0
         parsedDate: '2026'
     version: 1483
--   data:
-        DOI: 10.1007/978-3-032-30710-1_4
-        ISBN: 978-3-032-30709-5 978-3-032-30710-1
-        ISSN: ''
-        abstractNote: ''
-        accessDate: '2026-07-09T14:49:49Z'
-        archive: ''
-        archiveLocation: ''
-        bookTitle: Artificial Intelligence in Medicine
-        callNumber: ''
-        citationKey: lisowskaAddressingIncompleteData2027
-        collections: []
-        creators:
-        -   creatorType: editor
-            firstName: Pavel
-            lastName: Andreev
-        -   creatorType: editor
-            firstName: William
-            lastName: Van Woensel
-        -   creatorType: editor
-            firstName: John
-            lastName: Holmes
-        -   creatorType: editor
-            firstName: Antoine
-            lastName: Sauré
-        -   creatorType: author
-            firstName: Aneta
-            lastName: Lisowska
-        -   creatorType: author
-            firstName: Floris
-            lastName: Den Hengst
-        -   creatorType: author
-            firstName: Syed Ihtesham Hussain
-            lastName: Shah
-        -   creatorType: author
-            firstName: Annette
-            lastName: Ten Teije
-        -   creatorType: author
-            firstName: Omar
-            lastName: Bohoudi
-        -   creatorType: author
-            firstName: Pauline
-            lastName: Vissers
-        -   creatorType: author
-            firstName: Mahsoem
-            lastName: Ali
-        -   creatorType: author
-            firstName: Laura
-            lastName: Leeuwenburgh
-        -   creatorType: author
-            firstName: Martijn
-            lastName: Stommel
-        -   creatorType: author
-            firstName: Amber
-            lastName: Lamoré
-        -   creatorType: author
-            firstName: Inez
-            lastName: Verpalen
-        -   creatorType: author
-            firstName: Marjolein
-            lastName: Homs
-        -   creatorType: author
-            firstName: Bas Groot
-            lastName: Koerkamp
-        -   creatorType: author
-            firstName: Judith
-            lastName: De Vos-Geelen
-        -   creatorType: author
-            firstName: Sven
-            lastName: Mieog
-        -   creatorType: author
-            firstName: Jeanin E.
-            lastName: Van Hooft
-        -   creatorType: author
-            firstName: Lois
-            lastName: Daamen
-        -   creatorType: author
-            firstName: Vincent E.
-            lastName: De Meijer
-        -   creatorType: author
-            firstName: Hanneke
-            lastName: Wilmink
-        -   creatorType: author
-            firstName: Hanneke
-            lastName: Van Laarhoven
-        -   creatorType: author
-            firstName: Marc
-            lastName: Besselink
-        -   creatorType: author
-            firstName: Geert
-            lastName: Kazemier
-        -   creatorType: author
-            name: for the Dutch Pancreatic Cancer Group
-        date: '2027'
-        dateAdded: '2026-07-09T14:49:49Z'
-        dateModified: '2026-07-09T14:49:49Z'
-        edition: ''
-        extra: ''
-        format: ''
-        itemType: bookSection
-        key: SRFMLVB3
-        language: en
-        libraryCatalog: DOI.org (Crossref)
-        numberOfVolumes: ''
-        originalDate: ''
-        originalPlace: ''
-        originalPublisher: ''
-        pages: 28-37
-        place: Cham
-        publisher: Springer Nature Switzerland
-        relations: {}
-        rights: ''
-        series: ''
-        seriesNumber: ''
-        shortTitle: Addressing Incomplete Data in Survival and Quality of Life Prediction
-        tags: []
-        title: 'Addressing Incomplete Data in Survival and Quality of Life Prediction:
-            A Pancreatic Cancer Case Study'
-        url: https://link.springer.com/10.1007/978-3-032-30710-1_4
-        version: 1407
-        volume: '16748'
-    key: SRFMLVB3
-    library:
-        id: 4989916
-        links:
-            alternate:
-                href: https://www.zotero.org/groups/lrvu-publications
-                type: text/html
-        name: lrvu-publications
-        type: group
-    links:
-        alternate:
-            href: https://www.zotero.org/groups/lrvu-publications/items/SRFMLVB3
-            type: text/html
-        self:
-            href: https://api.zotero.org/groups/4989916/items/SRFMLVB3
-            type: application/json
-    meta:
-        createdByUser:
-            id: 12590531
-            links:
-                alternate:
-                    href: https://www.zotero.org/florisdenhengst
-                    type: text/html
-            name: ''
-            username: florisdenhengst
-        creatorSummary: Lisowska et al.
-        lastModifiedByUser:
-            id: 13137509
-            links:
-                alternate:
-                    href: https://www.zotero.org/chaohui.guo.cn
-                    type: text/html
-            name: Chaohui Guo
-            username: chaohui.guo.cn
-        numChildren: 0
-        parsedDate: '2027'
-    version: 1407
 -   data:
         DOI: 10.18653/V1/2023.FINDINGS-EMNLP.296
         ISBN: ''
@@ -1898,6 +4447,116 @@
         numChildren: 0
         parsedDate: '2026'
     version: 1343
+-   data:
+        DOI: ''
+        ISSN: ''
+        PMCID: ''
+        PMID: ''
+        abstractNote: ''
+        accessDate: ''
+        archive: ''
+        archiveLocation: ''
+        callNumber: ''
+        citationKey: Ilievski2025_AligningGeneralizationHumans
+        collections: []
+        creators:
+        -   creatorType: author
+            firstName: Filip
+            lastName: Ilievski
+        -   creatorType: author
+            firstName: Barbara
+            lastName: Hammer
+        -   creatorType: author
+            firstName: Frank
+            lastName: van Harmelen
+        -   creatorType: author
+            firstName: Benjamin
+            lastName: Paassen
+        -   creatorType: author
+            firstName: Sascha
+            lastName: Saralajew
+        -   creatorType: author
+            firstName: Ute
+            lastName: Schmid
+        -   creatorType: author
+            firstName: Michael
+            lastName: Biehl
+        -   creatorType: author
+            firstName: Marianna
+            lastName: Bolognesi
+        -   creatorType: author
+            firstName: Xin Luna
+            lastName: Dong
+        -   creatorType: author
+            firstName: Kiril
+            lastName: Gashteovski
+        -   creatorType: author
+            name: others
+        date: '2025'
+        dateAdded: '2025-11-14T09:42:29Z'
+        dateModified: '2026-02-16T13:40:50Z'
+        extra: ''
+        issue: ''
+        itemType: journalArticle
+        journalAbbreviation: ''
+        key: AV2DVUHB
+        language: ''
+        libraryCatalog: ''
+        pages: 1–12
+        partNumber: ''
+        partTitle: ''
+        place: ''
+        publicationTitle: Nature Machine Intelligence
+        publisher: Nature Publishing Group UK London
+        relations: {}
+        rights: ''
+        section: ''
+        series: ''
+        seriesText: ''
+        seriesTitle: ''
+        shortTitle: ''
+        tags: []
+        title: Aligning generalization between humans and machines
+        url: https://arxiv.org/abs/2411.15626
+        version: 1552
+        volume: ''
+    key: AV2DVUHB
+    library:
+        id: 4989916
+        links:
+            alternate:
+                href: https://www.zotero.org/groups/lrvu-publications
+                type: text/html
+        name: lrvu-publications
+        type: group
+    links:
+        alternate:
+            href: https://www.zotero.org/groups/lrvu-publications/items/AV2DVUHB
+            type: text/html
+        self:
+            href: https://api.zotero.org/groups/4989916/items/AV2DVUHB
+            type: application/json
+    meta:
+        createdByUser:
+            id: 13135791
+            links:
+                alternate:
+                    href: https://www.zotero.org/filipilievski
+                    type: text/html
+            name: ''
+            username: filipilievski
+        creatorSummary: Ilievski et al.
+        lastModifiedByUser:
+            id: 11114839
+            links:
+                alternate:
+                    href: https://www.zotero.org/frank.van.harmelen
+                    type: text/html
+            name: Frank van Harmelen
+            username: Frank.van.Harmelen
+        numChildren: 0
+        parsedDate: '2025'
+    version: 1552
 -   data:
         DOI: ''
         ISBN: ''
@@ -3123,96 +5782,6 @@
             name: Frank van Harmelen
             username: Frank.van.Harmelen
         creatorSummary: Daza et al.
-        lastModifiedByUser:
-            id: 18057342
-            links:
-                alternate:
-                    href: https://www.zotero.org/shaur.gaur
-                    type: text/html
-            name: ''
-            username: Shaur.Gaur
-        numChildren: 0
-        parsedDate: '2025'
-    version: 1260
--   data:
-        DOI: 10.48550/ARXIV.2509.20113
-        ISSN: ''
-        PMCID: ''
-        PMID: ''
-        abstractNote: ''
-        accessDate: ''
-        archive: ''
-        archiveLocation: ''
-        callNumber: ''
-        citationKey: Karabulut2025_DiscoveringAssociationRules
-        collections: []
-        creators:
-        -   creatorType: author
-            firstName: Erkan
-            lastName: Karabulut
-        -   creatorType: author
-            firstName: Daniel
-            lastName: Daza
-        -   creatorType: author
-            firstName: Paul
-            lastName: Groth
-        -   creatorType: author
-            firstName: Victoria
-            lastName: Degeler
-        date: '2025'
-        dateAdded: '2025-11-17T14:48:25Z'
-        dateModified: '2026-02-16T13:40:50Z'
-        extra: 'arXiv: 2509.20113'
-        issue: ''
-        itemType: journalArticle
-        journalAbbreviation: ''
-        key: LNBSAU9T
-        language: ''
-        libraryCatalog: ''
-        pages: ''
-        partNumber: ''
-        partTitle: ''
-        place: ''
-        publicationTitle: CoRR
-        publisher: ''
-        relations: {}
-        rights: ''
-        section: ''
-        series: ''
-        seriesText: ''
-        seriesTitle: ''
-        shortTitle: ''
-        tags: []
-        title: Discovering Association Rules in High-Dimensional Small Tabular Data
-        url: https://doi.org/10.48550/arXiv.2509.20113
-        version: 1260
-        volume: abs/2509.20113
-    key: LNBSAU9T
-    library:
-        id: 4989916
-        links:
-            alternate:
-                href: https://www.zotero.org/groups/lrvu-publications
-                type: text/html
-        name: lrvu-publications
-        type: group
-    links:
-        alternate:
-            href: https://www.zotero.org/groups/lrvu-publications/items/LNBSAU9T
-            type: text/html
-        self:
-            href: https://api.zotero.org/groups/4989916/items/LNBSAU9T
-            type: application/json
-    meta:
-        createdByUser:
-            id: 11114839
-            links:
-                alternate:
-                    href: https://www.zotero.org/frank.van.harmelen
-                    type: text/html
-            name: Frank van Harmelen
-            username: Frank.van.Harmelen
-        creatorSummary: Karabulut et al.
         lastModifiedByUser:
             id: 18057342
             links:
@@ -4917,89 +7486,6 @@
         parsedDate: '2024'
     version: 1258
 -   data:
-        DOI: 10.48550/ARXIV.2402.07384
-        abstractNote: ''
-        accessDate: ''
-        archive: ''
-        archiveID: ''
-        archiveLocation: ''
-        callNumber: ''
-        citationKey: Zhang2024_ExploringPerceptualLimitation
-        collections: []
-        creators:
-        -   creatorType: author
-            firstName: Jiarui
-            lastName: Zhang
-        -   creatorType: author
-            firstName: Jinyi
-            lastName: Hu
-        -   creatorType: author
-            firstName: Mahyar
-            lastName: Khayatkhoei
-        -   creatorType: author
-            firstName: Filip
-            lastName: Ilievski
-        -   creatorType: author
-            firstName: Maosong
-            lastName: Sun
-        date: '2024'
-        dateAdded: '2024-12-17T13:02:05Z'
-        dateModified: '2026-02-16T13:40:50Z'
-        extra: 'arXiv: 2402.07384'
-        genre: ''
-        itemType: preprint
-        key: 74ZWUAKE
-        language: ''
-        libraryCatalog: ''
-        place: ''
-        relations: {}
-        repository: ''
-        rights: ''
-        series: ''
-        seriesNumber: ''
-        shortTitle: ''
-        tags: []
-        title: Exploring Perceptual Limitation of Multimodal Large Language Models
-        url: https://doi.org/10.48550/arXiv.2402.07384
-        version: 1258
-    key: 74ZWUAKE
-    library:
-        id: 4989916
-        links:
-            alternate:
-                href: https://www.zotero.org/groups/lrvu-publications
-                type: text/html
-        name: lrvu-publications
-        type: group
-    links:
-        alternate:
-            href: https://www.zotero.org/groups/lrvu-publications/items/74ZWUAKE
-            type: text/html
-        self:
-            href: https://api.zotero.org/groups/4989916/items/74ZWUAKE
-            type: application/json
-    meta:
-        createdByUser:
-            id: 13135791
-            links:
-                alternate:
-                    href: https://www.zotero.org/filipilievski
-                    type: text/html
-            name: ''
-            username: filipilievski
-        creatorSummary: Zhang et al.
-        lastModifiedByUser:
-            id: 18057342
-            links:
-                alternate:
-                    href: https://www.zotero.org/shaur.gaur
-                    type: text/html
-            name: ''
-            username: Shaur.Gaur
-        numChildren: 0
-        parsedDate: '2024'
-    version: 1258
--   data:
         DOI: ''
         abstractNote: As Artificial Intelligence (AI) is having more influence on
             our everyday lives, it becomes important that AI-based decisions are transparent
@@ -6483,116 +8969,6 @@
             name: ''
             username: filipilievski
         creatorSummary: Hoppe et al.
-        lastModifiedByUser:
-            id: 18057342
-            links:
-                alternate:
-                    href: https://www.zotero.org/shaur.gaur
-                    type: text/html
-            name: ''
-            username: Shaur.Gaur
-        numChildren: 0
-        parsedDate: '2025'
-    version: 1256
--   data:
-        DOI: ''
-        ISSN: ''
-        PMCID: ''
-        PMID: ''
-        abstractNote: ''
-        accessDate: ''
-        archive: ''
-        archiveLocation: ''
-        callNumber: ''
-        citationKey: Ilievski2025_AligningGeneralizationHumans
-        collections: []
-        creators:
-        -   creatorType: author
-            firstName: Filip
-            lastName: Ilievski
-        -   creatorType: author
-            firstName: Barbara
-            lastName: Hammer
-        -   creatorType: author
-            firstName: Frank
-            lastName: van Harmelen
-        -   creatorType: author
-            firstName: Benjamin
-            lastName: Paassen
-        -   creatorType: author
-            firstName: Sascha
-            lastName: Saralajew
-        -   creatorType: author
-            firstName: Ute
-            lastName: Schmid
-        -   creatorType: author
-            firstName: Michael
-            lastName: Biehl
-        -   creatorType: author
-            firstName: Marianna
-            lastName: Bolognesi
-        -   creatorType: author
-            firstName: Xin Luna
-            lastName: Dong
-        -   creatorType: author
-            firstName: Kiril
-            lastName: Gashteovski
-        -   creatorType: author
-            name: others
-        date: '2025'
-        dateAdded: '2025-11-14T09:42:29Z'
-        dateModified: '2026-02-16T13:40:50Z'
-        extra: ''
-        issue: ''
-        itemType: journalArticle
-        journalAbbreviation: ''
-        key: AV2DVUHB
-        language: ''
-        libraryCatalog: ''
-        pages: 1–12
-        partNumber: ''
-        partTitle: ''
-        place: ''
-        publicationTitle: Nature Machine Intelligence
-        publisher: Nature Publishing Group UK London
-        relations: {}
-        rights: ''
-        section: ''
-        series: ''
-        seriesText: ''
-        seriesTitle: ''
-        shortTitle: ''
-        tags: []
-        title: Aligning generalization between humans and machines
-        url: ''
-        version: 1256
-        volume: ''
-    key: AV2DVUHB
-    library:
-        id: 4989916
-        links:
-            alternate:
-                href: https://www.zotero.org/groups/lrvu-publications
-                type: text/html
-        name: lrvu-publications
-        type: group
-    links:
-        alternate:
-            href: https://www.zotero.org/groups/lrvu-publications/items/AV2DVUHB
-            type: text/html
-        self:
-            href: https://api.zotero.org/groups/4989916/items/AV2DVUHB
-            type: application/json
-    meta:
-        createdByUser:
-            id: 13135791
-            links:
-                alternate:
-                    href: https://www.zotero.org/filipilievski
-                    type: text/html
-            name: ''
-            username: filipilievski
-        creatorSummary: Ilievski et al.
         lastModifiedByUser:
             id: 18057342
             links:
@@ -27049,99 +29425,6 @@
         parsedDate: '2019'
     version: 1236
 -   data:
-        DOI: 10.1007/978-3-030-62008-0
-        ISBN: 978-3-030-62007-3
-        ISSN: ''
-        abstractNote: ''
-        accessDate: ''
-        archive: ''
-        archiveLocation: ''
-        callNumber: ''
-        citationKey: Huang2020_WebInformationSystems
-        collections: []
-        creators:
-        -   creatorType: editor
-            firstName: Zhisheng
-            lastName: Huang
-        -   creatorType: editor
-            firstName: Wouter
-            lastName: Beek
-        -   creatorType: editor
-            firstName: Hua
-            lastName: Wang
-        -   creatorType: editor
-            firstName: Rui
-            lastName: Zhou
-        -   creatorType: editor
-            firstName: Yanchun
-            lastName: Zhang
-        date: '2020'
-        dateAdded: '2023-03-24T12:41:25Z'
-        dateModified: '2026-02-16T13:40:50Z'
-        edition: ''
-        extra: ''
-        format: ''
-        itemType: book
-        key: TXQT5WLC
-        language: ''
-        libraryCatalog: ''
-        numPages: ''
-        numberOfVolumes: ''
-        originalDate: ''
-        originalPlace: ''
-        originalPublisher: ''
-        place: ''
-        publisher: Springer
-        relations: {}
-        rights: ''
-        series: Lecture Notes in Computer Science
-        seriesNumber: ''
-        shortTitle: ''
-        tags: []
-        title: Web Information Systems Engineering - WISE 2020 - 21st International
-            Conference, Amsterdam, The Netherlands, October 20-24, 2020, Proceedings,
-            Part II
-        url: https://doi.org/10.1007/978-3-030-62008-0
-        version: 1236
-        volume: '12343'
-    key: TXQT5WLC
-    library:
-        id: 4989916
-        links:
-            alternate:
-                href: https://www.zotero.org/groups/lrvu-publications
-                type: text/html
-        name: lrvu-publications
-        type: group
-    links:
-        alternate:
-            href: https://www.zotero.org/groups/lrvu-publications/items/TXQT5WLC
-            type: text/html
-        self:
-            href: https://api.zotero.org/groups/4989916/items/TXQT5WLC
-            type: application/json
-    meta:
-        createdByUser:
-            id: 10215556
-            links:
-                alternate:
-                    href: https://www.zotero.org/michaelcochez
-                    type: text/html
-            name: Michael Cochez
-            username: michaelcochez
-        creatorSummary: Huang et al.
-        lastModifiedByUser:
-            id: 18057342
-            links:
-                alternate:
-                    href: https://www.zotero.org/shaur.gaur
-                    type: text/html
-            name: ''
-            username: Shaur.Gaur
-        numChildren: 0
-        parsedDate: '2020'
-    version: 1236
--   data:
         DOI: 10.1007/978-3-030-62005-9
         ISBN: 978-3-030-62004-2
         ISSN: ''
@@ -35158,306 +37441,6 @@
         parsedDate: '2024'
     version: 1227
 -   data:
-        DOI: 10.1038/s41597-023-02757-0
-        ISSN: 2052-4463
-        PMCID: ''
-        PMID: ''
-        abstractNote: Drug repositioning is a faster and more affordable solution
-            than traditional drug discovery approaches. From this perspective, computational
-            drug repositioning using knowledge graphs is a very promising direction.
-            Knowledge graphs constructed from drug data and information can be used
-            to generate hypotheses (molecule/drug - target links) through link prediction
-            using machine learning algorithms. However, it remains rare to have a
-            holistically constructed knowledge graph using the broadest possible features
-            and drug characteristics, which is freely available to the community.
-            The OREGANO knowledge graph aims at filling this gap. The purpose of this
-            paper is to present the OREGANO knowledge graph, which includes natural
-            compounds related data. The graph was developed from scratch by retrieving
-            data directly from the knowledge sources to be integrated. We therefore
-            designed the expected graph model and proposed a method for merging nodes
-            between the different knowledge sources, and finally, the data were cleaned.
-            The knowledge graph, as well as the source codes for the ETL process,
-            are openly available on the GitHub of the OREGANO project (https://gitub.u-bordeaux.fr/erias/oregano).
-        accessDate: ''
-        archive: ''
-        archiveLocation: ''
-        callNumber: ''
-        citationKey: Boudin2023_OREGANOKnowledgeGraph
-        collections: []
-        creators:
-        -   creatorType: author
-            firstName: Marina
-            lastName: Boudin
-        -   creatorType: author
-            firstName: Gayo
-            lastName: Diallo
-        -   creatorType: author
-            firstName: Martin
-            lastName: Drancé
-        -   creatorType: author
-            firstName: Fleur
-            lastName: Mougin
-        date: '2023-12-06'
-        dateAdded: '2024-03-09T07:36:40Z'
-        dateModified: '2026-02-16T13:40:50Z'
-        extra: ''
-        issue: '1'
-        itemType: journalArticle
-        journalAbbreviation: Scientific Data
-        key: DMFPJW64
-        language: ''
-        libraryCatalog: ''
-        pages: '871'
-        partNumber: ''
-        partTitle: ''
-        place: ''
-        publicationTitle: Scientific Data
-        publisher: ''
-        relations: {}
-        rights: ''
-        section: ''
-        series: ''
-        seriesText: ''
-        seriesTitle: ''
-        shortTitle: ''
-        tags: []
-        title: The OREGANO knowledge graph for computational drug repurposing
-        url: https://doi.org/10.1038/s41597-023-02757-0
-        version: 1227
-        volume: '10'
-    key: DMFPJW64
-    library:
-        id: 4989916
-        links:
-            alternate:
-                href: https://www.zotero.org/groups/lrvu-publications
-                type: text/html
-        name: lrvu-publications
-        type: group
-    links:
-        alternate:
-            href: https://www.zotero.org/groups/lrvu-publications/items/DMFPJW64
-            type: text/html
-        self:
-            href: https://api.zotero.org/groups/4989916/items/DMFPJW64
-            type: application/json
-    meta:
-        createdByUser:
-            id: 11114839
-            links:
-                alternate:
-                    href: https://www.zotero.org/frank.van.harmelen
-                    type: text/html
-            name: Frank van Harmelen
-            username: Frank.van.Harmelen
-        creatorSummary: Boudin et al.
-        lastModifiedByUser:
-            id: 18057342
-            links:
-                alternate:
-                    href: https://www.zotero.org/shaur.gaur
-                    type: text/html
-            name: ''
-            username: Shaur.Gaur
-        numChildren: 0
-        parsedDate: '2023-12-06'
-    version: 1227
--   data:
-        DOI: https://doi.org/10.1016/j.jbi.2023.104395
-        ISSN: 1532-0464
-        PMCID: ''
-        PMID: ''
-        abstractNote: 'Objective The study has dual objectives. Our first objective
-            (1) is to develop a community-of-practice-based evaluation methodology
-            for knowledge-intensive computational methods. We target a whitebox analysis
-            of the computational methods to gain insight on their functional features
-            and inner workings. In more detail, we aim to answer evaluation questions
-            on (i) support offered by computational methods for functional features
-            within the application domain; and (ii) in-depth characterizations of
-            the underlying computational processes, models, data and knowledge of
-            the computational methods. Our second objective (2) involves applying
-            the evaluation methodology to answer questions (i) and (ii) for knowledge-intensive
-            clinical decision support (CDS) methods, which operationalize clinical
-            knowledge as computer interpretable guidelines (CIG); we focus on multimorbidity
-            CIG-based clinical decision support (MGCDS) methods that target multimorbidity
-            treatment plans. Materials and methods Our methodology directly involves
-            the research community of practice in (a) identifying functional features
-            within the application domain; (b) defining exemplar case studies covering
-            these features; and (c) solving the case studies using their developed
-            computational methods—research groups detail their solutions and functional
-            feature support in solution reports. Next, the study authors (d) perform
-            a qualitative analysis of the solution reports, identifying and characterizing
-            common themes (or dimensions) among the computational methods. This methodology
-            is well suited to perform whitebox analysis, as it directly involves the
-            respective developers in studying inner workings and feature support of
-            computational methods. Moreover, the established evaluation parameters
-            (e.g., features, case studies, themes) constitute a re-usable benchmark
-            framework, which can be used to evaluate new computational methods as
-            they are developed. We applied our community-of-practice-based evaluation
-            methodology on MGCDS methods. Results Six research groups submitted comprehensive
-            solution reports for the exemplar case studies. Solutions for two of these
-            case studies were reported by all groups. We identified four evaluation
-            dimensions: detection of adverse interactions, management strategy representation,
-            implementation paradigms, and human-in-the-loop support. Based on our
-            whitebox analysis, we present answers to the evaluation questions (i)
-            and (ii) for MGCDS methods. Discussion The proposed evaluation methodology
-            includes features of illuminative and comparison-based approaches; focusing
-            on understanding rather than judging/scoring or identifying gaps in current
-            methods. It involves answering evaluation questions with direct involvement
-            of the research community of practice, who participate in setting up evaluation
-            parameters and solving exemplar case studies. Our methodology was successfully
-            applied to evaluate six MGCDS knowledge-intensive computational methods.
-            We established that, while the evaluated methods provide a multifaceted
-            set of solutions with different benefits and drawbacks, no single MGCDS
-            method currently provides a comprehensive solution for MGCDS. Conclusion
-            We posit that our evaluation methodology, applied here to gain new insights
-            into MGCDS, can be used to assess other types of knowledge-intensive computational
-            methods and answer other types of evaluation questions. Our case studies
-            can be accessed at our GitHub repository (https://github.com/william-vw/MGCDS).'
-        accessDate: ''
-        archive: ''
-        archiveLocation: ''
-        callNumber: ''
-        citationKey: Woensel2023_CommunityofpracticebasedEvaluationMethodology
-        collections: []
-        creators:
-        -   creatorType: author
-            firstName: William Van
-            lastName: Woensel
-        -   creatorType: author
-            firstName: Samson W.
-            lastName: Tu
-        -   creatorType: author
-            firstName: Wojtek
-            lastName: Michalowski
-        -   creatorType: author
-            firstName: Syed Sibte Raza
-            lastName: Abidi
-        -   creatorType: author
-            firstName: Samina
-            lastName: Abidi
-        -   creatorType: author
-            firstName: Jose-Ramon
-            lastName: Alonso
-        -   creatorType: author
-            firstName: Alessio
-            lastName: Bottrighi
-        -   creatorType: author
-            firstName: Marc
-            lastName: Carrier
-        -   creatorType: author
-            firstName: Ruth
-            lastName: Edry
-        -   creatorType: author
-            firstName: Irit
-            lastName: Hochberg
-        -   creatorType: author
-            firstName: Malvika
-            lastName: Rao
-        -   creatorType: author
-            firstName: Stephen
-            lastName: Kingwell
-        -   creatorType: author
-            firstName: Alexandra
-            lastName: Kogan
-        -   creatorType: author
-            firstName: Mar
-            lastName: Marcos
-        -   creatorType: author
-            firstName: Begoña Martínez
-            lastName: Salvador
-        -   creatorType: author
-            firstName: Martin
-            lastName: Michalowski
-        -   creatorType: author
-            firstName: Luca
-            lastName: Piovesan
-        -   creatorType: author
-            firstName: David
-            lastName: Riaño
-        -   creatorType: author
-            firstName: Paolo
-            lastName: Terenziani
-        -   creatorType: author
-            firstName: Szymon
-            lastName: Wilk
-        -   creatorType: author
-            firstName: Mor
-            lastName: Peleg
-        date: '2023'
-        dateAdded: '2024-03-06T21:33:24Z'
-        dateModified: '2026-02-16T13:40:50Z'
-        extra: ''
-        issue: ''
-        itemType: journalArticle
-        journalAbbreviation: ''
-        key: EI554SUV
-        language: ''
-        libraryCatalog: ''
-        pages: '104395'
-        partNumber: ''
-        partTitle: ''
-        place: ''
-        publicationTitle: Journal of Biomedical Informatics
-        publisher: ''
-        relations: {}
-        rights: ''
-        section: ''
-        series: ''
-        seriesText: ''
-        seriesTitle: ''
-        shortTitle: ''
-        tags:
-        -   tag: Benchmarking
-        -   tag: Clinical
-        -   tag: Computer-interpretable clinical guidelines
-        -   tag: Decision support systems
-        -   tag: Evaluation study
-        -   tag: Multimorbidity
-        title: A community-of-practice-based evaluation methodology for knowledge
-            intensive computational methods and its application to multimorbidity
-            decision support
-        url: https://www.sciencedirect.com/science/article/pii/S1532046423001168
-        version: 1227
-        volume: '142'
-    key: EI554SUV
-    library:
-        id: 4989916
-        links:
-            alternate:
-                href: https://www.zotero.org/groups/lrvu-publications
-                type: text/html
-        name: lrvu-publications
-        type: group
-    links:
-        alternate:
-            href: https://www.zotero.org/groups/lrvu-publications/items/EI554SUV
-            type: text/html
-        self:
-            href: https://api.zotero.org/groups/4989916/items/EI554SUV
-            type: application/json
-    meta:
-        createdByUser:
-            id: 11114839
-            links:
-                alternate:
-                    href: https://www.zotero.org/frank.van.harmelen
-                    type: text/html
-            name: Frank van Harmelen
-            username: Frank.van.Harmelen
-        creatorSummary: Woensel et al.
-        lastModifiedByUser:
-            id: 18057342
-            links:
-                alternate:
-                    href: https://www.zotero.org/shaur.gaur
-                    type: text/html
-            name: ''
-            username: Shaur.Gaur
-        numChildren: 0
-        parsedDate: '2023'
-    version: 1227
--   data:
         DOI: 10.48550/arXiv.2312.02317
         abstractNote: 'Most current methods for multi-hop question answering (QA)
             over knowledge graphs (KGs) only provide final conclusive answers without
@@ -40477,79 +42460,6 @@
         numChildren: 0
         parsedDate: '2024'
     version: 1218
--   data:
-        DOI: ''
-        ISBN: ''
-        ISSN: ''
-        abstractNote: ''
-        accessDate: ''
-        archive: ''
-        archiveLocation: ''
-        callNumber: ''
-        citationKey: zotero-4426
-        collections: []
-        conferenceName: ''
-        creators: []
-        date: ''
-        dateAdded: '2025-02-04T09:35:04Z'
-        dateModified: '2025-07-07T13:12:12Z'
-        eventPlace: ''
-        extra: ''
-        issue: ''
-        itemType: conferencePaper
-        key: W7PTAXYX
-        language: ''
-        libraryCatalog: ''
-        numberOfVolumes: ''
-        pages: ''
-        place: ''
-        proceedingsTitle: ''
-        publisher: ''
-        relations: {}
-        rights: ''
-        series: ''
-        seriesNumber: ''
-        shortTitle: ''
-        tags: []
-        title: ''
-        url: ''
-        version: 1219
-        volume: ''
-    key: W7PTAXYX
-    library:
-        id: 4989916
-        links:
-            alternate:
-                href: https://www.zotero.org/groups/lrvu-publications
-                type: text/html
-        name: lrvu-publications
-        type: group
-    links:
-        alternate:
-            href: https://www.zotero.org/groups/lrvu-publications/items/W7PTAXYX
-            type: text/html
-        self:
-            href: https://api.zotero.org/groups/4989916/items/W7PTAXYX
-            type: application/json
-    meta:
-        createdByUser:
-            id: 7770939
-            links:
-                alternate:
-                    href: https://www.zotero.org/inesblin
-                    type: text/html
-            name: ''
-            username: inesblin
-        lastModifiedByUser:
-            id: 18057342
-            links:
-                alternate:
-                    href: https://www.zotero.org/shaur.gaur
-                    type: text/html
-            name: ''
-            username: Shaur.Gaur
-        numChildren: 0
-    version: 1219
 -   data:
         DOI: ''
         ISBN: ''
