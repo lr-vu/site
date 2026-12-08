@@ -308,20 +308,7 @@
   title: PhD student
   github: https://github.com/federicakulka
   linkedin: https://www.linkedin.com/in/federica-kulka/
-
-- name: Floris den Hengst
-  orderby: Hengst
-  keywords:
-    - reinforcement learning
-    - goal specification
-    - alignment
-  image: /images/people/floris.jpg
-  role: postdoc
-  title: researcher
-  github: https://github.com/florisdenhengst/
-  scholar: https://scholar.google.nl/citations?user=8I8iSHkAAAAJ
-  website: https://florisdh.nl/
-
+  
 - name: Erkan Karabulut
   orderby: Karabulut
   image: /images/people/Erkan.png
@@ -357,6 +344,21 @@
   role: guest
 
 # Alumni
+
+- name: Floris den Hengst
+  orderby: Hengst
+  keywords:
+    - reinforcement learning
+    - goal specification
+    - alignment
+  image: /images/people/floris.jpg
+  role: alumnus
+  bio: Now at VU [Human Movement Sciences](https://vu.nl/en/about-vu/faculties/faculty-of-behavioural-and-movement-sciences/more-about/research-human-movement-sciences)
+  title: researcher
+  github: https://github.com/florisdenhengst/
+  scholar: https://scholar.google.nl/citations?user=8I8iSHkAAAAJ
+  website: https://florisdh.nl/
+
 
 - name: Syed Ihtesham Shah
   orderby: Shah
