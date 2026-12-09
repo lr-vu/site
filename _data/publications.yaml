@@ -1,4 +1,1224 @@
 -   data:
+        DOI: 10.48550/ARXIV.2608.14121
+        ISSN: ''
+        PMCID: ''
+        PMID: ''
+        abstractNote: ''
+        accessDate: ''
+        archive: ''
+        archiveLocation: ''
+        callNumber: ''
+        citationKey: younesianOvercomingShortcutLearning2026
+        collections: []
+        creators:
+        -   creatorType: author
+            firstName: Taraneh
+            lastName: Younesian
+        -   creatorType: author
+            firstName: Steve
+            lastName: Azzolin
+        -   creatorType: author
+            firstName: Antonio
+            lastName: Longa
+        -   creatorType: author
+            firstName: Francesco
+            lastName: Ferrini
+        -   creatorType: author
+            firstName: Vincenzo Marco De
+            lastName: Luca
+        -   creatorType: author
+            firstName: Stefano
+            lastName: Teso
+        date: '2026'
+        dateAdded: '2026-12-09T16:29:54Z'
+        dateModified: '2026-12-09T16:29:54Z'
+        extra: 'arXiv: 2608.14121'
+        issue: ''
+        itemType: journalArticle
+        journalAbbreviation: ''
+        key: 6S7F47LF
+        language: ''
+        libraryCatalog: ''
+        pages: ''
+        partNumber: ''
+        partTitle: ''
+        place: ''
+        publicationTitle: CoRR
+        publisher: ''
+        relations: {}
+        rights: ''
+        section: ''
+        series: ''
+        seriesText: ''
+        seriesTitle: ''
+        shortTitle: ''
+        tags: []
+        title: Overcoming Shortcut Learning in Graph Neural Networks through Active
+            Explanation Guidance
+        url: https://doi.org/10.48550/arXiv.2608.14121
+        version: 1714
+        volume: abs/2608.14121
+    key: 6S7F47LF
+    library:
+        id: 4989916
+        links:
+            alternate:
+                href: https://www.zotero.org/groups/lrvu-publications
+                type: text/html
+        name: lrvu-publications
+        type: group
+    links:
+        alternate:
+            href: https://www.zotero.org/groups/lrvu-publications/items/6S7F47LF
+            type: text/html
+        self:
+            href: https://api.zotero.org/groups/4989916/items/6S7F47LF
+            type: application/json
+    meta:
+        createdByUser:
+            id: 11114839
+            links:
+                alternate:
+                    href: https://www.zotero.org/frank.van.harmelen
+                    type: text/html
+            name: Frank van Harmelen
+            username: Frank.van.Harmelen
+        creatorSummary: Younesian et al.
+        lastModifiedByUser:
+            id: 8249033
+            links:
+                alternate:
+                    href: https://www.zotero.org/f_hoppe
+                    type: text/html
+            name: Fabian Hoppe
+            username: f_hoppe
+        numChildren: 0
+        parsedDate: '2026'
+    version: 1714
+-   data:
+        DOI: 10.48550/ARXIV.2608.03715
+        ISSN: ''
+        PMCID: ''
+        PMID: ''
+        abstractNote: ''
+        accessDate: ''
+        archive: ''
+        archiveLocation: ''
+        callNumber: ''
+        citationKey: sauterAmortizedInterventionalForecasting2026
+        collections: []
+        creators:
+        -   creatorType: author
+            firstName: Andreas
+            lastName: Sauter
+        -   creatorType: author
+            firstName: Sumit
+            lastName: Sourabh
+        -   creatorType: author
+            firstName: Drona
+            lastName: Kandhai
+        -   creatorType: author
+            firstName: Erman
+            lastName: Acar
+        date: '2026'
+        dateAdded: '2026-12-09T16:28:01Z'
+        dateModified: '2026-12-09T16:28:01Z'
+        extra: 'arXiv: 2608.03715'
+        issue: ''
+        itemType: journalArticle
+        journalAbbreviation: ''
+        key: U37DDHVR
+        language: ''
+        libraryCatalog: ''
+        pages: ''
+        partNumber: ''
+        partTitle: ''
+        place: ''
+        publicationTitle: CoRR
+        publisher: ''
+        relations: {}
+        rights: ''
+        section: ''
+        series: ''
+        seriesText: ''
+        seriesTitle: ''
+        shortTitle: ''
+        tags: []
+        title: Amortized Interventional Forecasting for Multivariate CIR Processes
+        url: https://doi.org/10.48550/arXiv.2608.03715
+        version: 1715
+        volume: abs/2608.03715
+    key: U37DDHVR
+    library:
+        id: 4989916
+        links:
+            alternate:
+                href: https://www.zotero.org/groups/lrvu-publications
+                type: text/html
+        name: lrvu-publications
+        type: group
+    links:
+        alternate:
+            href: https://www.zotero.org/groups/lrvu-publications/items/U37DDHVR
+            type: text/html
+        self:
+            href: https://api.zotero.org/groups/4989916/items/U37DDHVR
+            type: application/json
+    meta:
+        createdByUser:
+            id: 11114839
+            links:
+                alternate:
+                    href: https://www.zotero.org/frank.van.harmelen
+                    type: text/html
+            name: Frank van Harmelen
+            username: Frank.van.Harmelen
+        creatorSummary: Sauter et al.
+        lastModifiedByUser:
+            id: 8249033
+            links:
+                alternate:
+                    href: https://www.zotero.org/f_hoppe
+                    type: text/html
+            name: Fabian Hoppe
+            username: f_hoppe
+        numChildren: 0
+        parsedDate: '2026'
+    version: 1715
+-   data:
+        DOI: 10.48550/ARXIV.2603.21728
+        ISSN: ''
+        PMCID: ''
+        PMID: ''
+        abstractNote: ''
+        accessDate: ''
+        archive: ''
+        archiveLocation: ''
+        callNumber: ''
+        citationKey: sauterEvoIdeatorEvolvingScientific2026
+        collections: []
+        creators:
+        -   creatorType: author
+            firstName: Andreas
+            lastName: Sauter
+        -   creatorType: author
+            firstName: Yuyue
+            lastName: Zhao
+        -   creatorType: author
+            firstName: Jacopo
+            lastName: Urbani
+        -   creatorType: author
+            firstName: Wenxiang
+            lastName: Hu
+        -   creatorType: author
+            firstName: Zaiqiao
+            lastName: Meng
+        -   creatorType: author
+            firstName: Lun
+            lastName: Zhou
+        -   creatorType: author
+            firstName: Xiaohui
+            lastName: Yan
+        -   creatorType: author
+            firstName: Yougang
+            lastName: Lyu
+        date: '2026'
+        dateAdded: '2026-12-09T16:27:29Z'
+        dateModified: '2026-12-09T16:27:29Z'
+        extra: 'arXiv: 2603.21728'
+        issue: ''
+        itemType: journalArticle
+        journalAbbreviation: ''
+        key: GBJW6TAQ
+        language: ''
+        libraryCatalog: ''
+        pages: ''
+        partNumber: ''
+        partTitle: ''
+        place: ''
+        publicationTitle: CoRR
+        publisher: ''
+        relations: {}
+        rights: ''
+        section: ''
+        series: ''
+        seriesText: ''
+        seriesTitle: ''
+        shortTitle: ''
+        tags: []
+        title: 'EvoIdeator: Evolving Scientific Ideas through Checklist-Grounded Reinforcement
+            Learning'
+        url: https://doi.org/10.48550/arXiv.2603.21728
+        version: 1716
+        volume: abs/2603.21728
+    key: GBJW6TAQ
+    library:
+        id: 4989916
+        links:
+            alternate:
+                href: https://www.zotero.org/groups/lrvu-publications
+                type: text/html
+        name: lrvu-publications
+        type: group
+    links:
+        alternate:
+            href: https://www.zotero.org/groups/lrvu-publications/items/GBJW6TAQ
+            type: text/html
+        self:
+            href: https://api.zotero.org/groups/4989916/items/GBJW6TAQ
+            type: application/json
+    meta:
+        createdByUser:
+            id: 11114839
+            links:
+                alternate:
+                    href: https://www.zotero.org/frank.van.harmelen
+                    type: text/html
+            name: Frank van Harmelen
+            username: Frank.van.Harmelen
+        creatorSummary: Sauter et al.
+        lastModifiedByUser:
+            id: 8249033
+            links:
+                alternate:
+                    href: https://www.zotero.org/f_hoppe
+                    type: text/html
+            name: Fabian Hoppe
+            username: f_hoppe
+        numChildren: 0
+        parsedDate: '2026'
+    version: 1716
+-   data:
+        DOI: 10.48550/ARXIV.2605.22142
+        ISSN: ''
+        PMCID: ''
+        PMID: ''
+        abstractNote: ''
+        accessDate: ''
+        archive: ''
+        archiveLocation: ''
+        callNumber: ''
+        citationKey: kimShortTermtoLongTermMemoryTransfer2026
+        collections: []
+        creators:
+        -   creatorType: author
+            firstName: Taewoon
+            lastName: Kim
+        -   creatorType: author
+            firstName: Vincent
+            lastName: François-Lavet
+        -   creatorType: author
+            firstName: Michael
+            lastName: Cochez
+        date: '2026'
+        dateAdded: '2026-12-09T16:24:43Z'
+        dateModified: '2026-12-09T16:24:43Z'
+        extra: 'arXiv: 2605.22142'
+        issue: ''
+        itemType: journalArticle
+        journalAbbreviation: ''
+        key: AD75RL6S
+        language: ''
+        libraryCatalog: ''
+        pages: ''
+        partNumber: ''
+        partTitle: ''
+        place: ''
+        publicationTitle: CoRR
+        publisher: ''
+        relations: {}
+        rights: ''
+        section: ''
+        series: ''
+        seriesText: ''
+        seriesTitle: ''
+        shortTitle: ''
+        tags: []
+        title: Short-Term-to-Long-Term Memory Transfer for Knowledge Graphs under
+            Partial Observability
+        url: https://doi.org/10.48550/arXiv.2605.22142
+        version: 1717
+        volume: abs/2605.22142
+    key: AD75RL6S
+    library:
+        id: 4989916
+        links:
+            alternate:
+                href: https://www.zotero.org/groups/lrvu-publications
+                type: text/html
+        name: lrvu-publications
+        type: group
+    links:
+        alternate:
+            href: https://www.zotero.org/groups/lrvu-publications/items/AD75RL6S
+            type: text/html
+        self:
+            href: https://api.zotero.org/groups/4989916/items/AD75RL6S
+            type: application/json
+    meta:
+        createdByUser:
+            id: 11114839
+            links:
+                alternate:
+                    href: https://www.zotero.org/frank.van.harmelen
+                    type: text/html
+            name: Frank van Harmelen
+            username: Frank.van.Harmelen
+        creatorSummary: Kim et al.
+        lastModifiedByUser:
+            id: 8249033
+            links:
+                alternate:
+                    href: https://www.zotero.org/f_hoppe
+                    type: text/html
+            name: Fabian Hoppe
+            username: f_hoppe
+        numChildren: 0
+        parsedDate: '2026'
+    version: 1717
+-   data:
+        DOI: 10.1007/978-3-032-42015-2_10
+        ISBN: ''
+        ISSN: ''
+        abstractNote: ''
+        accessDate: ''
+        archive: ''
+        archiveLocation: ''
+        callNumber: ''
+        citationKey: kimNeuroSymbolicMetapoliciesTemporal2026
+        collections: []
+        conferenceName: ''
+        creators:
+        -   creatorType: author
+            firstName: Taewoon
+            lastName: Kim
+        -   creatorType: author
+            firstName: Vincent
+            lastName: François-Lavet
+        -   creatorType: author
+            firstName: Michael
+            lastName: Cochez
+        -   creatorType: editor
+            firstName: Manolis
+            lastName: Koubarakis
+        -   creatorType: editor
+            firstName: Maria-Esther
+            lastName: Vidal
+        -   creatorType: editor
+            firstName: Axel
+            lastName: Polleres
+        -   creatorType: editor
+            firstName: Marieke van
+            lastName: Erp
+        -   creatorType: editor
+            firstName: Ernesto
+            lastName: Jiménez-Ruiz
+        -   creatorType: editor
+            firstName: Oshani
+            lastName: Seneviratne
+        -   creatorType: editor
+            firstName: Lora
+            lastName: Aroyo
+        -   creatorType: editor
+            firstName: Gianluca
+            lastName: Demartini
+        -   creatorType: editor
+            firstName: Reham
+            lastName: Alharbi
+        -   creatorType: editor
+            firstName: Roberto
+            lastName: Barile
+        -   creatorType: editor
+            firstName: Claudia
+            lastName: d'Amato
+        -   creatorType: editor
+            firstName: Valentina
+            lastName: Tamma
+        date: '2026'
+        dateAdded: '2026-12-09T16:24:27Z'
+        dateModified: '2026-12-09T16:24:27Z'
+        eventPlace: ''
+        extra: ''
+        issue: ''
+        itemType: conferencePaper
+        key: KDDPMWZ4
+        language: ''
+        libraryCatalog: ''
+        numberOfVolumes: ''
+        pages: 191–209
+        place: ''
+        proceedingsTitle: The Semantic Web - ISWC 2026 - 25th International Semantic
+            Web Conference, Bari, Italy, October 25-29, 2026, Proceedings, Part I
+        publisher: Springer
+        relations: {}
+        rights: ''
+        series: Lecture Notes in Computer Science
+        seriesNumber: ''
+        shortTitle: ''
+        tags: []
+        title: Neuro-Symbolic Meta-policies for Temporal Knowledge-Graph Memory Under
+            Partial Observability
+        url: https://doi.org/10.1007/978-3-032-42015-2\_10
+        version: 1718
+        volume: '17126'
+    key: KDDPMWZ4
+    library:
+        id: 4989916
+        links:
+            alternate:
+                href: https://www.zotero.org/groups/lrvu-publications
+                type: text/html
+        name: lrvu-publications
+        type: group
+    links:
+        alternate:
+            href: https://www.zotero.org/groups/lrvu-publications/items/KDDPMWZ4
+            type: text/html
+        self:
+            href: https://api.zotero.org/groups/4989916/items/KDDPMWZ4
+            type: application/json
+    meta:
+        createdByUser:
+            id: 11114839
+            links:
+                alternate:
+                    href: https://www.zotero.org/frank.van.harmelen
+                    type: text/html
+            name: Frank van Harmelen
+            username: Frank.van.Harmelen
+        creatorSummary: Kim et al.
+        lastModifiedByUser:
+            id: 8249033
+            links:
+                alternate:
+                    href: https://www.zotero.org/f_hoppe
+                    type: text/html
+            name: Fabian Hoppe
+            username: f_hoppe
+        numChildren: 0
+        parsedDate: '2026'
+    version: 1718
+-   data:
+        DOI: 10.1109/RO-MAN72286.2026.11714607
+        ISBN: ''
+        ISSN: ''
+        abstractNote: ''
+        accessDate: ''
+        archive: ''
+        archiveLocation: ''
+        callNumber: ''
+        citationKey: kimImprovingHumanRobotTeamwork2026
+        collections: []
+        conferenceName: ''
+        creators:
+        -   creatorType: author
+            firstName: Taewoon
+            lastName: Kim
+        -   creatorType: author
+            firstName: Emma M. van
+            lastName: Zoelen
+        -   creatorType: author
+            firstName: Mark A.
+            lastName: Neerincx
+        date: '2026'
+        dateAdded: '2026-12-09T16:23:49Z'
+        dateModified: '2026-12-09T16:23:49Z'
+        eventPlace: ''
+        extra: ''
+        issue: ''
+        itemType: conferencePaper
+        key: WJ7S5MYT
+        language: ''
+        libraryCatalog: ''
+        numberOfVolumes: ''
+        pages: 379–386
+        place: ''
+        proceedingsTitle: 35th IEEE International Conference on Robot and Human Interactive
+            Communication, RO-MAN 2026, Kitakyushu, Japan, August 24-28, 2026
+        publisher: IEEE
+        relations: {}
+        rights: ''
+        series: ''
+        seriesNumber: ''
+        shortTitle: ''
+        tags: []
+        title: Improving Human-Robot Teamwork in Urban Search and Rescue Through Episodic
+            Memory of Prior Collaboration
+        url: https://doi.org/10.1109/RO-MAN72286.2026.11714607
+        version: 1719
+        volume: ''
+    key: WJ7S5MYT
+    library:
+        id: 4989916
+        links:
+            alternate:
+                href: https://www.zotero.org/groups/lrvu-publications
+                type: text/html
+        name: lrvu-publications
+        type: group
+    links:
+        alternate:
+            href: https://www.zotero.org/groups/lrvu-publications/items/WJ7S5MYT
+            type: text/html
+        self:
+            href: https://api.zotero.org/groups/4989916/items/WJ7S5MYT
+            type: application/json
+    meta:
+        createdByUser:
+            id: 11114839
+            links:
+                alternate:
+                    href: https://www.zotero.org/frank.van.harmelen
+                    type: text/html
+            name: Frank van Harmelen
+            username: Frank.van.Harmelen
+        creatorSummary: Kim et al.
+        lastModifiedByUser:
+            id: 8249033
+            links:
+                alternate:
+                    href: https://www.zotero.org/f_hoppe
+                    type: text/html
+            name: Fabian Hoppe
+            username: f_hoppe
+        numChildren: 0
+        parsedDate: '2026'
+    version: 1719
+-   data:
+        DOI: ''
+        ISBN: ''
+        ISSN: ''
+        abstractNote: ''
+        accessDate: ''
+        archive: ''
+        archiveLocation: ''
+        callNumber: ''
+        citationKey: keetProceedingsJointOntology2026
+        collections: []
+        creators:
+        -   creatorType: editor
+            firstName: C. Maria
+            lastName: Keet
+        -   creatorType: editor
+            firstName: Naveen
+            lastName: Lamba
+        -   creatorType: editor
+            firstName: Patrick
+            lastName: Lambrix
+        -   creatorType: editor
+            firstName: Sanju
+            lastName: Tiwari
+        -   creatorType: editor
+            firstName: Stefano De
+            lastName: Giorgis
+        -   creatorType: editor
+            firstName: Guendalina
+            lastName: Righetti
+        -   creatorType: editor
+            firstName: Gabriele
+            lastName: Sacco
+        -   creatorType: editor
+            firstName: João Luiz Rebelo
+            lastName: Moreira
+        -   creatorType: editor
+            firstName: Walter
+            lastName: Terkaj
+        -   creatorType: editor
+            firstName: Mattia
+            lastName: Fumagalli
+        -   creatorType: editor
+            firstName: Damion M.
+            lastName: Dooley
+        -   creatorType: editor
+            firstName: Davide
+            lastName: Audrito
+        -   creatorType: editor
+            firstName: Francesca
+            lastName: Grasso
+        -   creatorType: editor
+            firstName: Roberto
+            lastName: Nai
+        -   creatorType: editor
+            firstName: Emilio
+            lastName: Sulis
+        -   creatorType: editor
+            firstName: Peter L.
+            lastName: Elkin
+        -   creatorType: editor
+            firstName: Jeremy
+            lastName: Ravenel
+        -   creatorType: editor
+            firstName: Ken
+            lastName: Archer
+        -   creatorType: editor
+            firstName: José M. Parente de
+            lastName: Oliveira
+        -   creatorType: editor
+            firstName: Alcides
+            lastName: Lopes
+        -   creatorType: editor
+            firstName: Luana
+            lastName: Bulla
+        -   creatorType: editor
+            firstName: Gabriele
+            lastName: Tuccio
+        -   creatorType: editor
+            firstName: Giusy Giulia
+            lastName: Tuccari
+        -   creatorType: editor
+            firstName: Ítalo
+            lastName: Oliveira
+        -   creatorType: editor
+            firstName: Daniele Francesco
+            lastName: Santamaria
+        -   creatorType: editor
+            firstName: Gal
+            lastName: Engelberg
+        -   creatorType: editor
+            firstName: Gianpietro
+            lastName: Castiglione
+        -   creatorType: editor
+            firstName: Giampaolo
+            lastName: Bella
+        -   creatorType: editor
+            firstName: Antonis
+            lastName: Bikakis
+        -   creatorType: editor
+            firstName: Roberta
+            lastName: Ferrario
+        -   creatorType: editor
+            firstName: Stéphane
+            lastName: Jean
+        -   creatorType: editor
+            firstName: Béatrice
+            lastName: Markhoff
+        -   creatorType: editor
+            firstName: Alessandro
+            lastName: Mosca
+        -   creatorType: editor
+            firstName: Marianna Nicolosi
+            lastName: Asmundo
+        -   creatorType: editor
+            firstName: Maria M.
+            lastName: Hedblom
+        -   creatorType: editor
+            firstName: Oliver
+            lastName: Kutz
+        -   creatorType: editor
+            firstName: Bart
+            lastName: Gajderowicz
+        -   creatorType: editor
+            firstName: Daniela
+            lastName: Rosu
+        -   creatorType: editor
+            firstName: Janna
+            lastName: Hastings
+        -   creatorType: editor
+            firstName: Jacqueline
+            lastName: Csonka-Peeren
+        -   creatorType: editor
+            firstName: John
+            lastName: Beverley
+        -   creatorType: editor
+            firstName: William D.
+            lastName: Duncan
+        -   creatorType: editor
+            firstName: Julie C.
+            lastName: Bowker
+        -   creatorType: editor
+            firstName: Hollen N.
+            lastName: Reischer
+        -   creatorType: editor
+            firstName: Yongun
+            lastName: He
+        -   creatorType: editor
+            firstName: Fabrício Henrique
+            lastName: Rodrigues
+        -   creatorType: editor
+            firstName: Adrien
+            lastName: Barton
+        -   creatorType: editor
+            firstName: Alessandro
+            lastName: Umbrico
+        -   creatorType: editor
+            firstName: Emilio M.
+            lastName: Sanfilippo
+        -   creatorType: editor
+            firstName: Fabio
+            lastName: Longo
+        date: '2026'
+        dateAdded: '2026-12-09T16:22:11Z'
+        dateModified: '2026-12-09T16:22:11Z'
+        edition: ''
+        extra: ''
+        format: ''
+        itemType: book
+        key: JRZ3255U
+        language: ''
+        libraryCatalog: ''
+        numPages: ''
+        numberOfVolumes: ''
+        originalDate: ''
+        originalPlace: ''
+        originalPublisher: ''
+        place: ''
+        publisher: CEUR-WS.org
+        relations: {}
+        rights: ''
+        series: CEUR Workshop Proceedings
+        seriesNumber: ''
+        shortTitle: ''
+        tags: []
+        title: 'Proceedings of the Joint Ontology Workshops (JOWO) - Episode XI: The
+            Sicilian Summer under the Etna, co-located with the 15th International
+            Conference on Formal Ontology in Information Systems (FOIS 2025), Catania,
+            Italy, September 8-12, 2025'
+        url: https://ceur-ws.org/Vol-4176
+        version: 1720
+        volume: '4176'
+    key: JRZ3255U
+    library:
+        id: 4989916
+        links:
+            alternate:
+                href: https://www.zotero.org/groups/lrvu-publications
+                type: text/html
+        name: lrvu-publications
+        type: group
+    links:
+        alternate:
+            href: https://www.zotero.org/groups/lrvu-publications/items/JRZ3255U
+            type: text/html
+        self:
+            href: https://api.zotero.org/groups/4989916/items/JRZ3255U
+            type: application/json
+    meta:
+        createdByUser:
+            id: 11114839
+            links:
+                alternate:
+                    href: https://www.zotero.org/frank.van.harmelen
+                    type: text/html
+            name: Frank van Harmelen
+            username: Frank.van.Harmelen
+        creatorSummary: Keet et al.
+        lastModifiedByUser:
+            id: 8249033
+            links:
+                alternate:
+                    href: https://www.zotero.org/f_hoppe
+                    type: text/html
+            name: Fabian Hoppe
+            username: f_hoppe
+        numChildren: 0
+        parsedDate: '2026'
+    version: 1720
+-   data:
+        DOI: ''
+        ISBN: ''
+        ISSN: ''
+        abstractNote: ''
+        accessDate: ''
+        archive: ''
+        archiveLocation: ''
+        callNumber: ''
+        citationKey: giorgisMQUESTMemeQuestionUnderstanding2026
+        collections: []
+        conferenceName: ''
+        creators:
+        -   creatorType: author
+            firstName: Stefano De
+            lastName: Giorgis
+        -   creatorType: author
+            firstName: Ting-Chih
+            lastName: Chen
+        -   creatorType: author
+            firstName: Filip
+            lastName: Ilievski
+        -   creatorType: editor
+            firstName: Hung-Yi
+            lastName: Lee
+        -   creatorType: editor
+            firstName: Sunipa
+            lastName: Dev
+        -   creatorType: editor
+            firstName: Junyi Jessy
+            lastName: Li
+        -   creatorType: editor
+            firstName: Desmond
+            lastName: Elliott
+        date: '2026'
+        dateAdded: '2026-12-09T16:21:04Z'
+        dateModified: '2026-12-09T16:21:04Z'
+        eventPlace: ''
+        extra: ''
+        issue: ''
+        itemType: conferencePaper
+        key: WXC3LGLA
+        language: ''
+        libraryCatalog: ''
+        numberOfVolumes: ''
+        pages: 3759–3784
+        place: ''
+        proceedingsTitle: Proceedings of the 2026 Conference on Empirical Methods
+            in Natural Language Processing, EMNLP 2026, Budapest, Hungary, October
+            24-29, 2026
+        publisher: Association for Computational Linguistics
+        relations: {}
+        rights: ''
+        series: ''
+        seriesNumber: ''
+        shortTitle: ''
+        tags: []
+        title: M-QUEST - Meme Question-Understanding Evaluation on Semantics and Toxicity
+        url: https://aclanthology.org/2026.emnlp-main.164/
+        version: 1721
+        volume: ''
+    key: WXC3LGLA
+    library:
+        id: 4989916
+        links:
+            alternate:
+                href: https://www.zotero.org/groups/lrvu-publications
+                type: text/html
+        name: lrvu-publications
+        type: group
+    links:
+        alternate:
+            href: https://www.zotero.org/groups/lrvu-publications/items/WXC3LGLA
+            type: text/html
+        self:
+            href: https://api.zotero.org/groups/4989916/items/WXC3LGLA
+            type: application/json
+    meta:
+        createdByUser:
+            id: 11114839
+            links:
+                alternate:
+                    href: https://www.zotero.org/frank.van.harmelen
+                    type: text/html
+            name: Frank van Harmelen
+            username: Frank.van.Harmelen
+        creatorSummary: Giorgis et al.
+        lastModifiedByUser:
+            id: 8249033
+            links:
+                alternate:
+                    href: https://www.zotero.org/f_hoppe
+                    type: text/html
+            name: Fabian Hoppe
+            username: f_hoppe
+        numChildren: 0
+        parsedDate: '2026'
+    version: 1721
+-   data:
+        DOI: 10.1177/22104968261453138
+        ISSN: ''
+        PMCID: ''
+        PMID: ''
+        abstractNote: ''
+        accessDate: ''
+        archive: ''
+        archiveLocation: ''
+        callNumber: ''
+        citationKey: fathallahExtendedNeOnGPTAdvancing2026
+        collections: []
+        creators:
+        -   creatorType: author
+            firstName: Nadeen
+            lastName: Fathallah
+        -   creatorType: author
+            firstName: Arunav
+            lastName: Das
+        -   creatorType: author
+            firstName: Stefano De
+            lastName: Giorgis
+        -   creatorType: author
+            firstName: Andrea
+            lastName: Poltronieri
+        -   creatorType: author
+            firstName: Peter
+            lastName: Haase
+        -   creatorType: author
+            firstName: Liubov
+            lastName: Kovriguina
+        -   creatorType: author
+            firstName: Albert
+            lastName: Meroño-Peñuela
+        -   creatorType: author
+            firstName: Elena
+            lastName: Simperl
+        -   creatorType: author
+            firstName: Steffen
+            lastName: Staab
+        -   creatorType: author
+            firstName: Alsayed
+            lastName: Algergawy
+        date: '2026'
+        dateAdded: '2026-12-09T16:20:46Z'
+        dateModified: '2026-12-09T16:20:46Z'
+        extra: ''
+        issue: '4'
+        itemType: journalArticle
+        journalAbbreviation: ''
+        key: GG2UR9WY
+        language: ''
+        libraryCatalog: ''
+        pages: ''
+        partNumber: ''
+        partTitle: ''
+        place: ''
+        publicationTitle: Semantic Web
+        publisher: ''
+        relations: {}
+        rights: ''
+        section: ''
+        series: ''
+        seriesText: ''
+        seriesTitle: ''
+        shortTitle: ''
+        tags: []
+        title: 'Extended NeOn-GPT: Advancing LLM-Powered Ontology Learning Through
+            Ontology Reuse and Automated Verification'
+        url: https://doi.org/10.1177/22104968261453138
+        version: 1722
+        volume: '17'
+    key: GG2UR9WY
+    library:
+        id: 4989916
+        links:
+            alternate:
+                href: https://www.zotero.org/groups/lrvu-publications
+                type: text/html
+        name: lrvu-publications
+        type: group
+    links:
+        alternate:
+            href: https://www.zotero.org/groups/lrvu-publications/items/GG2UR9WY
+            type: text/html
+        self:
+            href: https://api.zotero.org/groups/4989916/items/GG2UR9WY
+            type: application/json
+    meta:
+        createdByUser:
+            id: 11114839
+            links:
+                alternate:
+                    href: https://www.zotero.org/frank.van.harmelen
+                    type: text/html
+            name: Frank van Harmelen
+            username: Frank.van.Harmelen
+        creatorSummary: Fathallah et al.
+        lastModifiedByUser:
+            id: 8249033
+            links:
+                alternate:
+                    href: https://www.zotero.org/f_hoppe
+                    type: text/html
+            name: Fabian Hoppe
+            username: f_hoppe
+        numChildren: 0
+        parsedDate: '2026'
+    version: 1722
+-   data:
+        DOI: 10.24963/KR.2026/84
+        ISBN: ''
+        ISSN: ''
+        abstractNote: ''
+        accessDate: ''
+        archive: ''
+        archiveLocation: ''
+        callNumber: ''
+        citationKey: danieleGradientBasedOptimizationGodel2026
+        collections: []
+        conferenceName: ''
+        creators:
+        -   creatorType: author
+            firstName: Alessandro
+            lastName: Daniele
+        -   creatorType: author
+            firstName: Emile van
+            lastName: Krieken
+        -   creatorType: editor
+            firstName: Renata
+            lastName: Wassermann
+        -   creatorType: editor
+            firstName: Marie-Laure
+            lastName: Mugnier
+        -   creatorType: editor
+            firstName: Franz
+            lastName: Baader
+        date: '2026'
+        dateAdded: '2026-12-09T16:18:48Z'
+        dateModified: '2026-12-09T16:18:48Z'
+        eventPlace: ''
+        extra: ''
+        issue: ''
+        itemType: conferencePaper
+        key: Y8TL3JMU
+        language: ''
+        libraryCatalog: ''
+        numberOfVolumes: ''
+        pages: ''
+        place: ''
+        proceedingsTitle: Proceedings of the 23rd International Conference on Principles
+            of Knowledge Representation and Reasoning, KR 2026, Lisbon, Portugal,
+            July 20-23, 2026
+        publisher: ''
+        relations: {}
+        rights: ''
+        series: ''
+        seriesNumber: ''
+        shortTitle: ''
+        tags: []
+        title: Gradient-Based Optimization on Gödel Logic as Discrete Local Search
+        url: https://doi.org/10.24963/kr.2026/84
+        version: 1723
+        volume: ''
+    key: Y8TL3JMU
+    library:
+        id: 4989916
+        links:
+            alternate:
+                href: https://www.zotero.org/groups/lrvu-publications
+                type: text/html
+        name: lrvu-publications
+        type: group
+    links:
+        alternate:
+            href: https://www.zotero.org/groups/lrvu-publications/items/Y8TL3JMU
+            type: text/html
+        self:
+            href: https://api.zotero.org/groups/4989916/items/Y8TL3JMU
+            type: application/json
+    meta:
+        createdByUser:
+            id: 11114839
+            links:
+                alternate:
+                    href: https://www.zotero.org/frank.van.harmelen
+                    type: text/html
+            name: Frank van Harmelen
+            username: Frank.van.Harmelen
+        creatorSummary: Daniele and Krieken
+        lastModifiedByUser:
+            id: 8249033
+            links:
+                alternate:
+                    href: https://www.zotero.org/f_hoppe
+                    type: text/html
+            name: Fabian Hoppe
+            username: f_hoppe
+        numChildren: 0
+        parsedDate: '2026'
+    version: 1723
+-   data:
+        DOI: 10.1613/JAIR.1.22389
+        ISSN: ''
+        PMCID: ''
+        PMID: ''
+        abstractNote: ''
+        accessDate: ''
+        archive: ''
+        archiveLocation: ''
+        callNumber: ''
+        citationKey: marconatoSymbolGroundingNeuroSymbolic2026
+        collections: []
+        creators:
+        -   creatorType: author
+            firstName: Emanuele
+            lastName: Marconato
+        -   creatorType: author
+            firstName: Samuele
+            lastName: Bortolotti
+        -   creatorType: author
+            firstName: Emile van
+            lastName: Krieken
+        -   creatorType: author
+            firstName: Paolo
+            lastName: Morettin
+        -   creatorType: author
+            firstName: Elena
+            lastName: Umili
+        -   creatorType: author
+            firstName: Antonio
+            lastName: Vergari
+        -   creatorType: author
+            firstName: Efthymia
+            lastName: Tsamoura
+        -   creatorType: author
+            firstName: Andrea
+            lastName: Passerini
+        -   creatorType: author
+            firstName: Stefano
+            lastName: Teso
+        date: '2026'
+        dateAdded: '2026-12-09T16:16:50Z'
+        dateModified: '2026-12-09T16:16:50Z'
+        extra: ''
+        issue: ''
+        itemType: journalArticle
+        journalAbbreviation: ''
+        key: 6KGYEER9
+        language: ''
+        libraryCatalog: ''
+        pages: ''
+        partNumber: ''
+        partTitle: ''
+        place: ''
+        publicationTitle: J. Artif. Intell. Res.
+        publisher: ''
+        relations: {}
+        rights: ''
+        section: ''
+        series: ''
+        seriesText: ''
+        seriesTitle: ''
+        shortTitle: ''
+        tags: []
+        title: 'Symbol Grounding in Neuro-Symbolic AI: A Gentle Introduction to Reasoning
+            Shortcuts'
+        url: https://doi.org/10.1613/jair.1.22389
+        version: 1724
+        volume: '86'
+    key: 6KGYEER9
+    library:
+        id: 4989916
+        links:
+            alternate:
+                href: https://www.zotero.org/groups/lrvu-publications
+                type: text/html
+        name: lrvu-publications
+        type: group
+    links:
+        alternate:
+            href: https://www.zotero.org/groups/lrvu-publications/items/6KGYEER9
+            type: text/html
+        self:
+            href: https://api.zotero.org/groups/4989916/items/6KGYEER9
+            type: application/json
+    meta:
+        createdByUser:
+            id: 11114839
+            links:
+                alternate:
+                    href: https://www.zotero.org/frank.van.harmelen
+                    type: text/html
+            name: Frank van Harmelen
+            username: Frank.van.Harmelen
+        creatorSummary: Marconato et al.
+        lastModifiedByUser:
+            id: 8249033
+            links:
+                alternate:
+                    href: https://www.zotero.org/f_hoppe
+                    type: text/html
+            name: Fabian Hoppe
+            username: f_hoppe
+        numChildren: 0
+        parsedDate: '2026'
+    version: 1724
+-   data:
         DOI: ''
         ISSN: ''
         PMCID: ''
@@ -1326,105 +2546,6 @@
         numChildren: 0
         parsedDate: '2026'
     version: 1678
--   data:
-        DOI: ''
-        ISBN: ''
-        ISSN: ''
-        abstractNote: ''
-        accessDate: ''
-        archive: ''
-        archiveLocation: ''
-        callNumber: ''
-        citationKey: Giorgis2026_MQUESTMemeQuestionUnderstandinga
-        collections: []
-        conferenceName: ''
-        creators:
-        -   creatorType: author
-            firstName: Stefano De
-            lastName: Giorgis
-        -   creatorType: author
-            firstName: Ting-Chih
-            lastName: Chen
-        -   creatorType: author
-            firstName: Filip
-            lastName: Ilievski
-        -   creatorType: editor
-            firstName: Hung-Yi
-            lastName: Lee
-        -   creatorType: editor
-            firstName: Sunipa
-            lastName: Dev
-        -   creatorType: editor
-            firstName: Junyi Jessy
-            lastName: Li
-        -   creatorType: editor
-            firstName: Desmond
-            lastName: Elliott
-        date: '2026'
-        dateAdded: '2026-12-07T15:59:07Z'
-        dateModified: '2026-12-08T19:56:54Z'
-        eventPlace: ''
-        extra: ''
-        issue: ''
-        itemType: conferencePaper
-        key: 4DS625F8
-        language: ''
-        libraryCatalog: ''
-        numberOfVolumes: ''
-        pages: 3759–3784
-        place: ''
-        proceedingsTitle: Proceedings of the 2026 Conference on Empirical Methods
-            in Natural Language Processing, EMNLP 2026, Budapest, Hungary, October
-            24-29, 2026
-        publisher: Association for Computational Linguistics
-        relations: {}
-        rights: ''
-        series: ''
-        seriesNumber: ''
-        shortTitle: ''
-        tags:
-        -   tag: memes
-        title: M-QUEST - Meme Question-Understanding Evaluation on Semantics and Toxicity
-        url: https://aclanthology.org/2026.emnlp-main.164/
-        version: 1676
-        volume: ''
-    key: 4DS625F8
-    library:
-        id: 4989916
-        links:
-            alternate:
-                href: https://www.zotero.org/groups/lrvu-publications
-                type: text/html
-        name: lrvu-publications
-        type: group
-    links:
-        alternate:
-            href: https://www.zotero.org/groups/lrvu-publications/items/4DS625F8
-            type: text/html
-        self:
-            href: https://api.zotero.org/groups/4989916/items/4DS625F8
-            type: application/json
-    meta:
-        createdByUser:
-            id: 13135791
-            links:
-                alternate:
-                    href: https://www.zotero.org/filipilievski
-                    type: text/html
-            name: ''
-            username: filipilievski
-        creatorSummary: Giorgis et al.
-        lastModifiedByUser:
-            id: 11362521
-            links:
-                alternate:
-                    href: https://www.zotero.org/pbloemesquire
-                    type: text/html
-            name: ''
-            username: pbloemesquire
-        numChildren: 0
-        parsedDate: '2026'
-    version: 1676
 -   data:
         DOI: 10.48550/ARXIV.2608.04285
         ISSN: ''
