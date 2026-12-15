@@ -1,4 +1,185 @@
 -   data:
+        DOI: ''
+        ISBN: ''
+        ISSN: ''
+        abstractNote: ''
+        accessDate: ''
+        archive: ''
+        archiveLocation: ''
+        callNumber: ''
+        citationKey: bendler2026demonstrating
+        collections: []
+        conferenceName: ''
+        creators:
+        -   creatorType: author
+            firstName: Johannes E.
+            lastName: Bendler
+        -   creatorType: author
+            firstName: Yashrajsinh
+            lastName: Chudasama
+        -   creatorType: author
+            firstName: Mahsa
+            lastName: Forghani
+        -   creatorType: author
+            firstName: Enrique
+            lastName: Iglesias
+        -   creatorType: author
+            firstName: Disha
+            lastName: Purohit
+        -   creatorType: author
+            firstName: Jacquiline Rose
+            lastName: Roney
+        -   creatorType: author
+            firstName: Annette Ten
+            lastName: Teije
+        -   creatorType: author
+            firstName: Frank
+            lastName: van Harmelen
+        -   creatorType: author
+            firstName: Maria-Esther
+            lastName: Vidal
+        date: '2026'
+        dateAdded: '2026-12-14T09:23:20Z'
+        dateModified: '2026-12-14T09:23:20Z'
+        eventPlace: ''
+        extra: ''
+        issue: ''
+        itemType: conferencePaper
+        key: JWNHM562
+        language: ''
+        libraryCatalog: ''
+        numberOfVolumes: ''
+        pages: ''
+        place: ''
+        proceedingsTitle: The 38th benelux conference on artificial intelligence and
+            the 35th belgian dutch conference on machine learning
+        publisher: ''
+        relations: {}
+        rights: ''
+        series: ''
+        seriesNumber: ''
+        shortTitle: ''
+        tags: []
+        title: 'Demonstrating Tool4Boxology: Constructing and analysing neuro-symbolic
+            architectures'
+        url: https://openreview.net/forum?id=7So4lwXjGX
+        version: 1733
+        volume: ''
+    key: JWNHM562
+    library:
+        id: 4989916
+        links:
+            alternate:
+                href: https://www.zotero.org/groups/lrvu-publications
+                type: text/html
+        name: lrvu-publications
+        type: group
+    links:
+        alternate:
+            href: https://www.zotero.org/groups/lrvu-publications/items/JWNHM562
+            type: text/html
+        self:
+            href: https://api.zotero.org/groups/4989916/items/JWNHM562
+            type: application/json
+    meta:
+        createdByUser:
+            id: 16551154
+            links:
+                alternate:
+                    href: https://www.zotero.org/johanneseb
+                    type: text/html
+            name: ''
+            username: JohannesEB
+        creatorSummary: Bendler et al.
+        numChildren: 0
+        parsedDate: '2026'
+    version: 1733
+-   data:
+        DOI: 10.24963/ijcai.2026/940
+        ISBN: 978-1-956792-09-6
+        ISSN: ''
+        abstractNote: Neuro-symbolic systems are a promising paradigm for Hybrid Intelligence
+            (HI), combining the complementary strengths of symbolic reasoning and
+            machine learning in human-AI interactions. However, designing architectures
+            that satisfy desired properties currently relies on informal reasoning,
+            rather than a rigorous framework. Our research addresses this gap by developing
+            a formal intermediate layer that links architecture design to system properties.
+            Building on the visual pattern language of the Boxology for neuro-symbolic
+            systems, we develop a mathematical formalization that is grounded in Category
+            Theory, in order to enable proof-based guarantees of properties. The soundness
+            of this formalism will be demonstrated through empirical case studies
+            of existing Hybrid Intelligence systems. This work advances the theoretical
+            foundations of neuro-symbolic AI by supporting principled design of HI
+            systems.
+        accessDate: '2026-12-14T09:19:58Z'
+        archive: ''
+        archiveLocation: ''
+        callNumber: ''
+        citationKey: bendlerConfiguringNeuroSymbolicSystems2026
+        collections: []
+        conferenceName: Thirty-Fifth International Joint Conference on Artificial
+            Intelligence {IJCAI-26}
+        creators:
+        -   creatorType: author
+            firstName: Johannes E.
+            lastName: Bendler
+        date: 9/2026
+        dateAdded: '2026-12-14T09:19:58Z'
+        dateModified: '2026-12-14T09:19:58Z'
+        eventPlace: ''
+        extra: ''
+        issue: ''
+        itemType: conferencePaper
+        key: CEGJMN47
+        language: en
+        libraryCatalog: DOI.org (Crossref)
+        numberOfVolumes: ''
+        pages: 8323-8324
+        place: Bremen, Germany
+        proceedingsTitle: Proceedings of the Thirty-Fifth International Joint Conference
+            on Artificial Intelligence
+        publisher: International Joint Conferences on Artificial Intelligence Organization
+        relations: {}
+        rights: ''
+        series: ''
+        seriesNumber: ''
+        shortTitle: ''
+        tags: []
+        title: Configuring Neuro-Symbolic Systems with Guaranteed Properties with
+            Application in Hybrid Intelligence
+        url: https://www.ijcai.org/proceedings/2026/940
+        version: 1725
+        volume: ''
+    key: CEGJMN47
+    library:
+        id: 4989916
+        links:
+            alternate:
+                href: https://www.zotero.org/groups/lrvu-publications
+                type: text/html
+        name: lrvu-publications
+        type: group
+    links:
+        alternate:
+            href: https://www.zotero.org/groups/lrvu-publications/items/CEGJMN47
+            type: text/html
+        self:
+            href: https://api.zotero.org/groups/4989916/items/CEGJMN47
+            type: application/json
+    meta:
+        createdByUser:
+            id: 16551154
+            links:
+                alternate:
+                    href: https://www.zotero.org/johanneseb
+                    type: text/html
+            name: ''
+            username: JohannesEB
+        creatorSummary: Bendler
+        numChildren: 1
+        parsedDate: '2026'
+    version: 1725
+-   data:
         DOI: 10.48550/ARXIV.2608.14121
         ISSN: ''
         PMCID: ''
